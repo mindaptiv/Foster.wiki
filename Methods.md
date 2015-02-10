@@ -23,3 +23,6 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 
 * **void produceTimeZone(struct cyclonStruct& tory)**
  * This function calls the Windows method GetTimeZoneInformation, and stores the received bias and time zone names in the given cylonStruct.  Additionally, a conversion is done on the DWORD result of the GetTimeZoneInformation call, and the result is stored as the dst member variable of the cylonStruct.
+
+* **void produceDateTime(struct cylonStruct& tory)**
+ * This function calls the Windows method GetLocalTime, and stores the resulting responses for hours, minutes, seconds, milliseconds, day, date, month, and year in the provided cylonStruct.
