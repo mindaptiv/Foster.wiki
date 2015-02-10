@@ -22,14 +22,19 @@ Foster is the first of a five platform project for profiling a user and their sy
 The term "Final Five" is drawn from the rebooted Battlestar Galactica series, wherein the reveal of the "final five" humanoid Cylons was a major plot point towards the end of the show's run.  The five library projects take their names from these characters.  
 
 ### The Tighs
+![](http://i60.tinypic.com/2u8b0bq.jpg)
+
 The Ubuntu and Android are named for the married couple of Ellen and Saul respectively as both operating systems have a shared history as descendants of Linux.  
 
 ### Foster and Tyrol
 "Bad becomes good," - Tory Foster
 
+![](http://i60.tinypic.com/ojpafq.jpg)
+
 Foster and Tyrol represent the two flavors of Windows API's, while Tyrol wanted to retain the normalcy of his original life before discovering his true nature as a Cylon, Foster embraced her new life.  This is a reference to the split dynamic of Window's current ecosystem, with Tyrol representing the old Win32 based development and Foster as the new WinRT environment. Also there was a big bunch of drama with Foster killing Ty's wife, and then Ty kills Foster, and yeahhhh...  
 
 ### Anderson
+![](http://i58.tinypic.com/4j73lu.jpg)
 
 Anderson is iOS by default, because he kind of went off the deep end when they turned him into a hybrid anyway.
 
