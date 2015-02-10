@@ -29,3 +29,6 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 
 * **void produceDeviceName(struct cylonStruct& tory)**
  * This function calls a Windows socket WSAStartup, and makes a request for the host's name via gethostname.  After receiving the host name, WSACleanup() is called.  The method then converts the host name to a wstring and stores it in the provided cylonStruct.
+
+* **void produceProcessorInfo(struct cylonStruct& tf)**
+ * This function calls the Windows GetNativeSystemInfo method.
