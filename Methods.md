@@ -1,21 +1,5 @@
 # Methods
 ## Foster.cpp
-### Getters
-Standard getter methods that return the member variables of a given cylonStruct, these include:
-* **unsigned int getFosterMilliseconds(struct cylonStruct tf)**
-* **unsigned int getFosterSeconds(struct cylonStruct tf)**
-* **unsigned int getFosterMinutes(struct cylonStruct tf)**
-* **unsigned int getFosterHours(struct cylonStruct tf)**
-* **unsigned int getFosterDay(struct cylonStruct tf)**
-* **unsigned int getFosterDate(struct cylonStruct tf)**
-* **unsigned int getFosterMonth(struct cylonStruct tf)**
-* **unsigned int getFosterYear(struct cylonStruct tf)**
-* **long getFosterTimeZone(struct cylonStruct tf)**
-* **unsigned int getFosterDST(struct cylonStruct tf)**
-* **std::wstring getFosterTimeZoneName(struct cylonStruct tf)**
-* **std::wstring getFosterUsername(struct cylonStruct tf)**
-* **std::wstring getFosterDeviceName(struct cylonStruct tf)**
-
 ### Producers
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
 * **void produceUsername(struct cylonStruct& tf)**
@@ -36,3 +20,20 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 ### Constructor
 * **struct cylonStruct buildTory()**
 * This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled using all of the above producer methods, finally returning the new cylonStruct.
+
+### Getters
+Standard getter methods that return the member variables of a given cylonStruct, these include:
+* **unsigned int getFosterMilliseconds(struct cylonStruct tf)**
+* **unsigned int getFosterSeconds(struct cylonStruct tf)**
+* **unsigned int getFosterMinutes(struct cylonStruct tf)**
+* **unsigned int getFosterHours(struct cylonStruct tf)**
+* **unsigned int getFosterDay(struct cylonStruct tf)**
+* **unsigned int getFosterDate(struct cylonStruct tf)**
+* **unsigned int getFosterMonth(struct cylonStruct tf)**
+* **unsigned int getFosterYear(struct cylonStruct tf)**
+* **long getFosterTimeZone(struct cylonStruct tf)**
+* **unsigned int getFosterDST(struct cylonStruct tf)**
+* **std::wstring getFosterTimeZoneName(struct cylonStruct tf)**
+* **std::wstring getFosterUsername(struct cylonStruct tf)**
+* **std::wstring getFosterDeviceName(struct cylonStruct tf)**
+
