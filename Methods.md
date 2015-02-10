@@ -26,3 +26,6 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 
 * **void produceDateTime(struct cylonStruct& tory)**
  * This function calls the Windows method GetLocalTime, and stores the resulting responses for hours, minutes, seconds, milliseconds, day, date, month, and year in the provided cylonStruct.
+
+* **void produceDeviceName(struct cylonStruct& tory)**
+ * This function calls a Windows socket WSAStartup, and makes a request for the host's name via gethostname.  After receiving the host name, WSACleanup() is called.  The method then converts the host name to a wstring and stores it in the provided cylonStruct.
