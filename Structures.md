@@ -5,7 +5,7 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ###Variables
 * unsigned int milliseconds
- * current milliseconds for local time
+ * _current milliseconds for local time_
 * unsigned int seconds
  * current seconds for local time
 * unsigned int minutes
