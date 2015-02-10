@@ -20,3 +20,6 @@ Standard getter methods that return the member variables of a given cylonStruct,
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
 * **void produceUsername(struct cylonStruct& tf)**
  * This function calls the Windows UserInformation GetDisplayNameAsync() method to retrieve the username of the current logged in user.  To allow rapid refreshes of a cylonStruct, a blocking loop prevents the function from proceeding until the asynchronous response has replied with a result.  Finally, the function converts the result into a wstring and stores it in the provided cylonStruct.
+
+* **void produceTimeZone(struct cyclonStruct& tory)**
+ * This function calls the Windows method GetTimeZoneInformation, and stores the received bias and time zone names in the given cylonStruct.  Additionally, a conversion is done on the DWORD result of the GetTimeZoneInformation call, and the result is stored as the dst member variable of the cylonStruct.
