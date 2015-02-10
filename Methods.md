@@ -1,7 +1,6 @@
 # Methods
 ## Foster.cpp
-### Methods
-#### Getters
+### Getters
 Standard getter methods that return the member variables of a given cylonStruct, these include:
 * **unsigned int getFosterMilliseconds(struct cylonStruct tf);**
 * **unsigned int getFosterSeconds(struct cylonStruct tf);**
