@@ -32,3 +32,7 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 
 * **void produceProcessorInfo(struct cylonStruct& tf)**
  * This function calls the Windows GetNativeSystemInfo method.
+
+### Constructor
+* **struct cylonStruct buildTory()**
+* This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled using all of the above producer methods, finally returning the new cylonStruct.
