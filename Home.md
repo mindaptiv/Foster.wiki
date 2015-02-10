@@ -31,7 +31,7 @@ The Ubuntu and Android are named for the married couple of Ellen and Saul respec
 
 ![](http://i60.tinypic.com/ojpafq.jpg)
 
-Foster and Tyrol represent the two flavors of Windows API's, while Tyrol wanted to retain the normalcy of his original life before discovering his true nature as a Cylon, Foster embraced her new life.  This is a reference to the split dynamic of Window's current ecosystem, with Tyrol representing the old Win32 based development and Foster as the new WinRT environment. Also there was a big bunch of drama with Foster killing Ty's wife, and then Ty kills Foster, and yeahhhh...  
+Foster and Tyrol represent the two flavors of Windows API's, while Tyrol wanted to retain the normalcy of his original life before discovering his true nature as a Cylon, Foster embraced her new life.  This is a reference to the split dynamic of Window's current ecosystem, with Tyrol representing the old Win32 based development and Foster as the new WinRT environment. Also there was a big bunch of drama with Foster killing Ty's wife, and then Ty kills Foster, and yeahhhh...  Something something internal power struggle at Windows something something touch screens?
 
 ### Anderson
 ![](http://i58.tinypic.com/4j73lu.jpg)
