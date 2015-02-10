@@ -4,9 +4,12 @@
 cylonStruct acts as a container for holding user profile information, system settings, and hardware specifications, and should be compatible with Foster, as well as any other libraries as part of the Final Five project.
 
 ###Variables
-* local
- * local milliseconds
-* unsigned int seconds - local seconds
-* unsigned int minutes - local minutes
-* unsigned int hours - local hours in a 24 hour clock format
+* unsigned int milliseconds
+ * current milliseconds for local time
+* unsigned int seconds
+ * current seconds for local time
+* unsigned int minutes
+ * current minutes for local time
+* unsigned int hours
+ * current hours for local time, represented in 24 hour clock format
 * 
