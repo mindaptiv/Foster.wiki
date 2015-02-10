@@ -19,7 +19,7 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 
 ### Constructor
 * **struct cylonStruct buildTory()**
-* This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled using all of the above producer methods, finally returning the new cylonStruct.
+ * This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled using all of the above producer methods, finally returning the new cylonStruct.
 
 ### Getters
 Standard getter methods that return the member variables of a given cylonStruct, these include:
