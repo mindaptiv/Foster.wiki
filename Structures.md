@@ -7,10 +7,20 @@ cylonStruct acts as a container for holding user profile information, system set
 ####Time
 * **unsigned int milliseconds**
  * _current milliseconds for local time_
-* unsigned int seconds
- * current seconds for local time
-* unsigned int minutes
- * current minutes for local time
-* unsigned int hours
- * current hours for local time, represented in 24 hour clock format
-* 
+* **unsigned int seconds**
+ * _current seconds for local time_
+* **unsigned int minutes**
+ * _current minutes for local time_
+* **unsigned int hours**
+ * _current hours for local time, represented in 24 hour clock format_
+
+####Date
+* **unsigned int day**
+ * _day of the week, 0-6 for Sun-Sat_
+* **unsigned int date**
+ * _today's date, 1-31_
+* **unsigned int month**
+ * _the current month, 1-12_
+* **unsigned int year**
+ * _the current year, valid responses are 1601 until the cows come home_
+
