@@ -24,3 +24,10 @@ cylonStruct acts as a container for holding user profile information, system set
 * **unsigned int year**
  * _the current year, valid responses are 1601 until the cows come home_
 
+####Time Zone
+* **unsigned int dst**
+ * _0 is standard time, 1 is daylight time, otherwise is invalid_
+* **long timeZone**
+ * _time zone bias expressed in minutes +/- UTC_
+* **std::wstring wTimeZoneName**
+ * _standard abbreviation for time zone (EST, MST, etc.)
