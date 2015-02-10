@@ -31,3 +31,7 @@ cylonStruct acts as a container for holding user profile information, system set
  * _time zone bias expressed in minutes +/- UTC_
 * **std::wstring wTimeZoneName**
  * _standard abbreviation for time zone (EST, MST, etc.)
+
+####Error
+* **int32 error**
+ * _placeholder for returning errors_
