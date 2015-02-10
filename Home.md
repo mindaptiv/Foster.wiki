@@ -31,7 +31,7 @@ Foster and Tyrol represent the two flavors of Windows API's, while Tyrol wanted 
 
 ### Anderson
 
-Anderson is iOS by default, because he kind of went of the deep end when they turned him into a hybrid anyway.
+Anderson is iOS by default, because he kind of went off the deep end when they turned him into a hybrid anyway.
 
 
 
