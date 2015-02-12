@@ -36,4 +36,10 @@ Standard getter methods that return the member variables of a given cylonStruct,
 * **std::wstring getFosterTimeZoneName(struct cylonStruct tf)**
 * **std::wstring getFosterUsername(struct cylonStruct tf)**
 * **std::wstring getFosterDeviceName(struct cylonStruct tf)**
-
+* **unsigned short getFosterArchitecture(struct cylonStruct tf)**
+* **unsigned short getFosterProcessorLevel(struct cyclonStruct tf)**
+* **unsigned long getFosterPageSize(struct cylonStruct tf)**
+* **unsigned long getFosterProcessorCount(struct cylonStruct tf)**
+* **unsigned long getFosterAllocationGranularity(struct cylonStruct tf)**
+* **void* getFosterMinAppAddress(struct cylonStruct tf)**
+* **void* getFosterMaxAppAddress(struct cylonStruct tf)**
