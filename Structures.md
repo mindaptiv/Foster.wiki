@@ -48,6 +48,15 @@ cylonStruct acts as a container for holding user profile information, system set
 * **void* maxAppAaddress**
  * _highest address in memory that an application can access_
 
+####Memory
+* TBA
+
+####Account Picture
+* **Windows::Storage::IStorageFile^ picture**
+ * _container for the presently logged-in user's account picture_
+* **std::wstring pictureType**
+ * _gives the file extension of the picture variable, used for debugging purposes_
+
 ####Error
 * **int32 error**
  * _placeholder for returning errors_
