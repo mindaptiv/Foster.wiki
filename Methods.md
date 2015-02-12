@@ -43,3 +43,5 @@ Standard getter methods that return the member variables of a given cylonStruct,
 * **unsigned long getFosterAllocationGranularity(struct cylonStruct tf)**
 * **void* getFosterMinAppAddress(struct cylonStruct tf)**
 * **void* getFosterMaxAppAddress(struct cylonStruct tf)**
+* **std::wstring getFosterPictureType(struct cylonStruct tf)**
+* **Windows::Storage::IStorageFile^ getFosterPictureFile(struct cylonStruct tf)**
