@@ -15,7 +15,7 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
  * This function calls a Windows socket WSAStartup, and makes a request for the host's name via gethostname.  After receiving the host name, WSACleanup() is called.  The method then converts the host name to a wstring and stores it in the provided cylonStruct.
 
 * **void produceProcessorInfo(struct cylonStruct& tf)**
- * This function calls the Windows GetNativeSystemInfo method.
+ * This function calls the Windows GetNativeSystemInfo method and fills a local SYSTEM_INFO object.  The cylonStruct's processor architecture variable is set via an if-else interpretation of that object's wProcessorArchitecture enum.  Additionally, the cylonStruct's pageSize, minAppAddress, maxAppAddress, processorCount, and allocationGranularity are all gleaned from the SYSTEM_INFO object.
 
 ### Constructor
 * **struct cylonStruct buildTory()**
