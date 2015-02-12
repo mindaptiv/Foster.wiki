@@ -30,7 +30,23 @@ cylonStruct acts as a container for holding user profile information, system set
 * **long timeZone**
  * _time zone bias expressed in minutes +/- UTC_
 * **std::wstring wTimeZoneName**
- * _standard abbreviation for time zone (EST, MST, etc.)
+ * _standard abbreviation for time zone (EST, MST, etc.)_
+
+####Processor
+* **unsigned short architecture**
+ * _architecture of the processor, 1 is x64, 2 is ARM, 3 is Itanium, 4 is x86, and 0 is an invalid/unknown value_
+* **unsigned short processorLevel**
+ * _placeholder for architecture-dependent processor level information provided by Windows, currently unused_
+* **unsigned long pageSize**
+ * _page size utilized by processor, measured in bytes_
+* **unsigned long processorCount**
+ * _number of processors detected on the current machine_
+* **unsigned long allocationGranularity**
+ * _granularity for starting address where virtual memory can be allocated_
+* **void* minAppAddress**
+ * _lowest address in memory that an application can access_
+* **void* maxAppAaddress**
+ * _highest address in memory that an application can access_
 
 ####Error
 * **int32 error**
