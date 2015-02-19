@@ -23,6 +23,11 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceAccountPicture(struct cylonStruct& tf)**
  * This function retrieves the SmallImage format of the account picture for the presently logged-in user on the current machine.  For debugging purposes, the image's file type extension is also retrieved and converted into a wstring.  Both of these objects are then stored in the provided cylonStruct for later use.
 
+* **void ProduceDeviceInformation(struct cylonStruct& tf)**
+ * This function retrieves a DeviceInformationCollection^ object containing DeviceInformation entries for all installed devices on the current machine, and then sets the member data for installedDeviceCount and installDevices on the given cylonStruct.
+
+
+
 ### Constructor
 * **struct cylonStruct buildTory()**
  * This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled using all of the above producer methods, finally returning the new cylonStruct.
