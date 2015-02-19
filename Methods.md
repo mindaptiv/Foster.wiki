@@ -29,6 +29,8 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceDeviceTypeInformation(struct cylonStruct& tf, std::string type)**
  * This function retrieves a DeviceInformationCollection^ object like the previous method, but can filter results based on type (video capture, audio capture, audio render, image scanner, location aware, portable storage device, or all, where all recreates the results of the previous method).  It then sets the local device count and device collection variables for the specified type given in the string argument.
 
+* **void produceDeviceTypesInformation(struct cylonStruct& tf)**
+ * This function calls produceDeviceTypeInformation for video capture, audio capture, audio render, location aware, portable storage, and image scanning devices and sets all of the local variables for the provided cylonStruct for each of the retrieved DeviceInformationCollection^ objects and their sizes. 
 
 ### Constructor
 * **struct cylonStruct buildTory()**
