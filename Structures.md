@@ -58,6 +58,38 @@ cylonStruct acts as a container for holding user profile information, system set
 * **std::wstring pictureType**
  * _gives the file extension of the picture variable, used for debugging purposes_
 
+####Device Information
+* **unsigned int installedDeviceCount**
+ * _total number of installed devices detected_
+* **unsigned int detectedDeviceCount**
+ * _total number of currently detected devices_
+* **unsigned int portableStorageCount**
+ * _total number of currently attached portable storage devices_
+* **unsigned int videoCount**
+ * _total number of currently attached video capture devices_
+* **unsigned int micCount**
+ * _total number of currently attached audio capture devices_
+* **unsigned int speakerCount**
+ * _total number of currently attached audio rendering devices_
+* **unsigned int locationCount**
+ * _total number of currently attached location aware devices_
+* **unsigned int scannerCount**
+ * _total number of currently attached image scanning devices_
+* **Windows::Devices::Enumeration::DeviceInformationCollection^ installedDevices**
+ * _contains information on all currently installed devices_
+* **Windows::Devices::Enumeration::DeviceInformationCollection^ portableStorageDevices**
+ * _contains information on all currently attached portable storage devices_
+* **Windows::Devices::Enumeration::DeviceInformationCollection^ audioCaptureDevices**
+ * _contains information on all currently attached audio capture devices_
+* **Windows::Devices::Enumeration::DeviceInformationCollection^ audioRenderDevices**
+ * _contains information on all currently attached audio rendering devices_
+* **Windows::Devices::Enumeration::DeviceInformationCollection^ videoCaptureDevices**
+ * _contains information on all currently attached video capture devices_
+* **Windows::Devices::Enumeration::DeviceInformationCollection^ imageScannerDevices**
+ * _contains information on all currently attached image scanning devices_
+* **Windows::Devices::Enumeration::DeviceInformationCollection^ locationAwareDevices**
+ * _contains information on all currently attached location aware devices_
+
 ####Error
 * **int32 error**
  * _placeholder for returning errors_
