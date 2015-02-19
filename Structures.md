@@ -49,7 +49,8 @@ cylonStruct acts as a container for holding user profile information, system set
  * _highest address in memory that an application can access_
 
 ####Memory
-* TBA
+* **uint64 memoryBytes**
+ * _the minimum supported RAM size (in bytes) for WinRT_
 
 ####Account Picture
 * **Windows::Storage::IStorageFile^ picture**
