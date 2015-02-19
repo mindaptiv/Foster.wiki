@@ -18,7 +18,7 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
  * This function calls the Windows GetNativeSystemInfo method and fills a local SYSTEM_INFO object.  The cylonStruct's processor architecture variable is set via an if-else interpretation of that object's wProcessorArchitecture enum.  Additionally, the cylonStruct's pageSize, minAppAddress, maxAppAddress, processorCount, and allocationGranularity are all gleaned from the SYSTEM_INFO object.
 
 * **void produceMemoryInfo(struct cylonStruct& tf)**
- * This function is a placeholder for future functionality.
+ * Due to constraints on Windows RT, this function merely sets the value of the memoryBytes member variable of the given cylonStruct to 1 billion (aka 1 GB of RAM).
 
 * **void produceAccountPicture(struct cylonStruct& tf)**
  * This function retrieves the SmallImage format of the account picture for the presently logged-in user on the current machine.  For debugging purposes, the image's file type extension is also retrieved and converted into a wstring.  Both of these objects are then stored in the provided cylonStruct for later use.
