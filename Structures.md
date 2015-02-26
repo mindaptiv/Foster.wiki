@@ -1,5 +1,9 @@
 # Structures
 ##Cylon.h
+* [struct cylonStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-cylonstruct)
+* [struct deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct)
+* [struct displayStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-displaystruct)
+
 ###struct cylonStruct
 cylonStruct acts as a container for holding user profile information, system settings, and hardware specifications, and should be compatible with Foster, as well as any other libraries as part of [the Final Five project.](https://github.com/mindaptiv/Foster/wiki/About)
 
