@@ -78,7 +78,7 @@ cylonStruct acts as a container for holding user profile information, system set
 * **unsigned int scannerCount**
  * _total number of currently attached image scanning devices_
 * **std::list<struct deviceStruct> detectedDevices**
- * _doubly linked list filled with nodes of type deviceStruct, for holding all detected devices' metadata_
+ * _doubly linked list filled with nodes of type [deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct), for holding all detected devices' metadata_
 
 ####Error
 * **int32 error**
