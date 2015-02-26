@@ -34,7 +34,12 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ####Processor:
 * **unsigned short architecture**
- * _architecture of the processor, 1 is x64, 2 is ARM, 3 is Itanium, 4 is x86, and 0 is an invalid/unknown value_
+ * _architecture of the processor, supported values are:_
+   * _0 = error/unknown/invalid_
+    * _1 = x64_
+    * _2 = ARM_
+    * _3 = Itanium_ 
+    * _4 = x86_
 * **unsigned short processorLevel**
  * _placeholder for architecture-dependent processor level information provided by Windows, currently unused_
 * **unsigned long pageSize**
