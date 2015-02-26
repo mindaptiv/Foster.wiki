@@ -1,10 +1,10 @@
 # Structures
-##Cylon.h
-###struct cylonStruct
+##Cylon.h:
+###struct cylonStruct:
 cylonStruct acts as a container for holding user profile information, system settings, and hardware specifications, and should be compatible with Foster, as well as any other libraries as part of [the Final Five project.](https://github.com/mindaptiv/Foster/wiki/About)
 
-####Variables
-####Time
+####Variables:
+####Time:
 * **unsigned int milliseconds**
  * _current milliseconds for local time_
 * **unsigned int seconds**
@@ -14,7 +14,7 @@ cylonStruct acts as a container for holding user profile information, system set
 * **unsigned int hours**
  * _current hours for local time, represented in 24 hour clock format_
 
-####Date
+####Date:
 * **unsigned int day**
  * _day of the week, 0-6 for Sun-Sat_
 * **unsigned int date**
@@ -24,7 +24,7 @@ cylonStruct acts as a container for holding user profile information, system set
 * **unsigned int year**
  * _the current year, valid responses are 1601 until the cows come home_
 
-####Time Zone
+####Time Zone:
 * **unsigned int dst**
  * _0 is standard time, 1 is daylight time, otherwise is invalid_
 * **long timeZone**
@@ -32,7 +32,7 @@ cylonStruct acts as a container for holding user profile information, system set
 * **std::wstring wTimeZoneName**
  * _standard abbreviation for time zone (EST, MST, etc.)_
 
-####Processor
+####Processor:
 * **unsigned short architecture**
  * _architecture of the processor, 1 is x64, 2 is ARM, 3 is Itanium, 4 is x86, and 0 is an invalid/unknown value_
 * **unsigned short processorLevel**
@@ -48,19 +48,21 @@ cylonStruct acts as a container for holding user profile information, system set
 * **void* maxAppAaddress**
  * _highest address in memory that an application can access_
 
-####Memory
+####Memory:
 * **uint64 memoryBytes**
  * _the minimum supported RAM size (in bytes) for WinRT_
 * **unsigned int osArchitecture**
- * _operating system bit-level architecture, current supported values are 32 and 64 for 32-bit and 64-bit operating systems respectively_
+ * _operating system bit-level architecture, current supported values are:_
+  * _32 = 32-bit OS_
+  * _64 = 64-bit OS_
 
-####Account Picture
+####Account Picture:
 * **Windows::Storage::IStorageFile^ picture**
  * _container for the presently logged-in user's account picture_
 * **std::wstring pictureType**
  * _gives the file extension of the picture variable, used for debugging purposes_
 
-####Device Information
+####Device Information:
 * **unsigned int installedDeviceCount**
  * _total number of installed devices detected_
 * **unsigned int detectedDeviceCount**
@@ -80,15 +82,15 @@ cylonStruct acts as a container for holding user profile information, system set
 * **std::list<struct deviceStruct> detectedDevices**
  * _doubly linked list filled with nodes of type [deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct), for holding all detected devices' metadata_
 
-####Error
+####Error:
 * **int32 error**
  * _placeholder for returning errors_
 
-###struct deviceStruct
+###struct deviceStruct:
 deviceStruct acts as a container for holding specific information for a detected device in a singular location.
 
-####Variables
-####Type
+####Variables:
+####Type:
 * **unsigned int deviceType**
  * _denotes the type of device described in the deviceStruct.  Additionally used for polymorphic structs for more specific deviceTypes that "inherit" from deviceStruct.  Valid values include:_
    * _0 = erroneous type_
