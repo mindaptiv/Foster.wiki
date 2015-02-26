@@ -1,5 +1,9 @@
 # Methods
 ## Foster.cpp
+* [Producers](https://github.com/mindaptiv/Foster/wiki/Methods#producers)
+* [Builders](https://github.com/mindaptiv/Foster/wiki/Methods#builders)
+* [Getters](https://github.com/mindaptiv/Foster/wiki/Methods#getters)
+
 ### Producers
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
 * **void produceUsername(struct cylonStruct& tf)**
