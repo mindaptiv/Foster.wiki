@@ -165,4 +165,4 @@ deviceStruct acts as a container for holding specific information for a detected
 * **std::wstring wID**
  * _unique ID of the device, a string of "0" denotes a device with no valid ID found_
 * **std::wstring wIcon**
- * _path of the icon image of a device, a string of "0" denotes a device with no valid icon path found.  Currently unused_
+ * _path of the icon image of a device, a string of "0" denotes a device with no valid icon path found, currently unused_
