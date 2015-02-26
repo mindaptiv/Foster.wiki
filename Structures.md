@@ -11,6 +11,9 @@
  * [Error](https://github.com/mindaptiv/Foster/wiki/Structures#error)
 * [struct deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct)
  * [Type](https://github.com/mindaptiv/Foster/wiki/Structures#type)
+ * [Location](https://github.com/mindaptiv/Foster/wiki/Structures#location)
+ * [Names](https://github.com/mindaptiv/Foster/wiki/Structures#names)
+ * [Usability](https://github.com/mindaptiv/Foster/wiki/Structures#usability)
 * [struct displayStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-displaystruct)
 
 ###struct cylonStruct
