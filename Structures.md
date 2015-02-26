@@ -92,11 +92,11 @@ deviceStruct acts as a container for holding specific information for a detected
 * **unsigned int deviceType**
  * _denotes the type of device described in the deviceStruct.  Additionally used for polymorphic structs for more specific deviceTypes that "inherit" from deviceStruct.  Valid values include:_
    * _0 = erroneous type_
-   * _1 = generic type_
-   * _2 = audio capture_
-   * _3 = audio render_
-   * _4 = portable storage_
-   * _5 = video capture_
-   * _6 = image scanner_
-   * _7 = location aware_
-   * _8 = display_
+    * _1 = generic type_
+    * _2 = audio capture_
+    * _3 = audio render_
+    * _4 = portable storage_
+    * _5 = video capture_
+    * _6 = image scanner_
+    * _7 = location aware_
+    * _8 = display_
