@@ -85,3 +85,4 @@ cylonStruct acts as a container for holding user profile information, system set
  * _placeholder for returning errors_
 
 ###struct deviceStruct
+deviceStruct acts as a container for holding specific information for a detected device in a singular location.
