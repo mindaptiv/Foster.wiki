@@ -1,16 +1,16 @@
 # Structures
 ##Cylon.h
 * [struct cylonStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-cylonstruct)
- * [Time]
- * [Date]
- * [Time Zone]
- * [Processor]
- * [Memory]
- * [Account Picture]
- * [Device Information]
- * [Error]
+ * [Time](https://github.com/mindaptiv/Foster/wiki/Structures#time)
+ * [Date](https://github.com/mindaptiv/Foster/wiki/Structures#date)
+ * [Time Zone](https://github.com/mindaptiv/Foster/wiki/Structures#time-zone)
+ * [Processor](https://github.com/mindaptiv/Foster/wiki/Structures#processor)
+ * [Memory](https://github.com/mindaptiv/Foster/wiki/Structures#memory)
+ * [Account Picture](https://github.com/mindaptiv/Foster/wiki/Structures#account-picture)
+ * [Device Information](https://github.com/mindaptiv/Foster/wiki/Structures#device-information)
+ * [Error](https://github.com/mindaptiv/Foster/wiki/Structures#error)
 * [struct deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct)
- * [Type]
+ * [Type](https://github.com/mindaptiv/Foster/wiki/Structures#type)
 * [struct displayStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-displaystruct)
 
 ###struct cylonStruct
