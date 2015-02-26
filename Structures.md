@@ -83,3 +83,5 @@ cylonStruct acts as a container for holding user profile information, system set
 ####Error
 * **int32 error**
  * _placeholder for returning errors_
+
+###struct deviceStruct
