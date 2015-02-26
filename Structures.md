@@ -16,11 +16,30 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ####Date:
 * **unsigned int day**
- * _day of the week, 0-6 for Sun-Sat_
+ * _day of the week, supported values are:_
+   * _0 = Sunday_
+    * _1 = Monday_
+    * _2 = Tuesday_
+    * _3 = Wednesday_
+    * _4 = Thursday_
+    * _5 = Friday_
+    * _6 = Saturday_
 * **unsigned int date**
  * _today's date, 1-31_
 * **unsigned int month**
- * _the current month, 1-12_
+ * _the current month, supported values are:
+   * _1 = January_
+    * _2 = February_
+    * _3 = March_
+    * _4 = April_
+    * _5 = May_
+    * _6 = June_
+    * _7 = July_
+    * _8 = August_
+    * _9 = September_
+    * _10 = October_
+    * _11 = November_
+    * _12 = December_
 * **unsigned int year**
  * _the current year, valid responses are 1601 until the cows come home_
 
