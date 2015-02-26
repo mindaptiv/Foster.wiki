@@ -32,9 +32,10 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceDeviceTypesInformation(struct cylonStruct& tf)**
  * This function calls produceDeviceTypeInformation for video capture, audio capture, audio render, location aware, portable storage, and image scanning devices and sets all of the local variables for the provided cylonStruct for each of the retrieved DeviceInformationCollection^ objects and their sizes. 
 
-### Constructor
+### Builders
+Builder functions are similar to constructors.  They call various producers to create an object, and then return the fully formed structure for consumption by another method.
 * **struct cylonStruct buildTory()**
- * This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled using all of the above producer methods, finally returning the new cylonStruct.
+ * This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled many of the above [producer methods](https://github.com/mindaptiv/Foster/wiki/Methods#Producers), finally returning the new cylonStruct.
 
 ### Getters
 Standard getter methods that return the member variables of a given cylonStruct, these include:
