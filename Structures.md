@@ -26,7 +26,10 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ####Time Zone:
 * **unsigned int dst**
- * _0 is standard time, 1 is daylight time, otherwise is invalid_
+ * _denotes if time is current in DST mode, supported values are:_
+  * _0 = standard time_
+   * _1 = daylight time_ 
+   * _otherwise = invalid_
 * **long timeZone**
  * _time zone bias expressed in minutes +/- UTC_
 * **std::wstring wTimeZoneName**
