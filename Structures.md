@@ -142,3 +142,27 @@ deviceStruct acts as a container for holding specific information for a detected
     * _6 = image scanner_
     * _7 = location aware_
     * _8 = display_
+
+####Location
+* **unsigned int panelLocation**
+ * _for built in devices, such as laptop webcams, this value denotes the location of the device on the computer, supported values are:_
+  * _ _
+   * _ _
+* **bool inLid**
+ * _true if device is located in the lid of the computer, false otherwise_
+* **bool inDock**
+ * _true if device is located in the dock of the computer, false otherwise_
+
+####Usability
+* **bool isEnabled**
+ * _true if the device is presently enabled, false otherwise_
+* **bool isDefault**
+ * _true if the device is the default option for its device type, false otherwise_
+
+####Names
+* **std::wstring wName**
+ * _name of the device, a string of "0" denotes a device with no valid name found_
+* **std::wstring wID**
+ * _unique ID of the device, a string of "0" denotes a device with no valid ID found_
+* **std::wstring wIcon**
+ * _path of the icon image of a device, a string of "0" denotes a device with no valid icon path found.  Currently unused_
