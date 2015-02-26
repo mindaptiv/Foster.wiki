@@ -77,20 +77,8 @@ cylonStruct acts as a container for holding user profile information, system set
  * _total number of currently attached location aware devices_
 * **unsigned int scannerCount**
  * _total number of currently attached image scanning devices_
-* **Windows::Devices::Enumeration::DeviceInformationCollection^ installedDevices**
- * _contains information on all currently installed devices_
-* **Windows::Devices::Enumeration::DeviceInformationCollection^ portableStorageDevices**
- * _contains information on all currently attached portable storage devices_
-* **Windows::Devices::Enumeration::DeviceInformationCollection^ audioCaptureDevices**
- * _contains information on all currently attached audio capture devices_
-* **Windows::Devices::Enumeration::DeviceInformationCollection^ audioRenderDevices**
- * _contains information on all currently attached audio rendering devices_
-* **Windows::Devices::Enumeration::DeviceInformationCollection^ videoCaptureDevices**
- * _contains information on all currently attached video capture devices_
-* **Windows::Devices::Enumeration::DeviceInformationCollection^ imageScannerDevices**
- * _contains information on all currently attached image scanning devices_
-* **Windows::Devices::Enumeration::DeviceInformationCollection^ locationAwareDevices**
- * _contains information on all currently attached location aware devices_
+* **std::list<struct deviceStruct> detectedDevices**
+ * _doubly linked list filled with nodes of type deviceStruct, for holding all detected devices' metadata_
 
 ####Error
 * **int32 error**
