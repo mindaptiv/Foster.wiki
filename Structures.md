@@ -146,8 +146,13 @@ deviceStruct acts as a container for holding specific information for a detected
 ####Location
 * **unsigned int panelLocation**
  * _for built in devices, such as laptop webcams, this value denotes the location of the device on the computer, supported values are:_
-  * _ _
-   * _ _
+  * _0 = error/invalid/unknown_
+   * _1 = front_
+   * _2 = back_
+   * _3 = top_
+   * _4 = bottom_
+   * _5 = left_
+   * _6 = right_
 * **bool inLid**
  * _true if device is located in the lid of the computer, false otherwise_
 * **bool inDock**
