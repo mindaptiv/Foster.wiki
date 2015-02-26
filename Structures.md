@@ -51,6 +51,8 @@ cylonStruct acts as a container for holding user profile information, system set
 ####Memory
 * **uint64 memoryBytes**
  * _the minimum supported RAM size (in bytes) for WinRT_
+* **unsigned int osArchitecture**
+ * _operating system bit-level architecture, current supported values are 32 and 64 for 32-bit and 64-bit operating systems respectively_
 
 ####Account Picture
 * **Windows::Storage::IStorageFile^ picture**
