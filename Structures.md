@@ -174,3 +174,56 @@ deviceStruct acts as a container for holding specific information for a detected
  * _unique ID of the device, a string of "0" denotes a device with no valid ID found_
 * **std::wstring wIcon**
  * _path of the icon image of a device, a string of "0" denotes a device with no valid icon path found, currently unused_
+
+###struct displayStruct
+displayStruct holds additional information for a display device not normally found in a deviceStruct, but contains a pointer to a deviceStruct so that its location may be used for the list of deviceStructs found in [cylonStruct.](https://github.com/mindaptiv/Foster/wiki/Structures#struct-cylonstruct)
+
+####Variables
+####Parent
+* **struct deviceStruct superDevice**
+ * _a pointer to the displayStruct's parent deviceStruct container_
+
+####Rotation
+* **unsigned int rotationPreference**
+ * _the preferred rotation of the current app, supported values are:_
+    * _0 = none_
+     * _1 = landscape_
+     * _2 = portrait_
+     * _4 = flipped landscape_
+     * _8 = flipped portrait_
+* **unsigned int currentRotation**
+ * _the current rotation of the primary monitor, supported values are:_
+    * _0 = none_
+     * _1 = landscape_
+     * _2 = portrait_
+     * _4 = flipped landscape_
+     * _8 = flipped portrait_
+* **unsigned int nativeRotation**
+ * _the native rotation of the primary monitor, supported values are:_
+    * _0 = none_
+     * _1 = landscape_
+     * _2 = portrait_
+     * _4 = flipped landscape_
+     * _8 = flipped portrait_
+
+####Resolution
+* **unsigned int resolutionScale**
+ * _the current scale of the resolution in reference to the size of the primary monitor, supported values are:_
+    * _0 = invalid/unknown/error_
+     * _100 = 100%_
+     * _120 = 120%_
+     * _140 = 140%_
+     * _150 = 150%_
+     * _160 = 160%_
+     * _180 = 180%_
+     * _225 = presently unused but still a possible return value from Microsoft's API_
+* **float32 logicalDPI**
+ * _the logical dots per inch of the primary monitor_
+* **float32 rawDPIX**
+ * _the raw dots per inch across the width of the primary monitor_
+* **float32 rawDPIY**
+ * _the raw dots per inch across the height of the primary monitor_
+
+####3D
+* **bool isStereoscopicEnabled**
+ * _true of stereoscopic 3D is enabled on the primary monitor, false otherwise_
