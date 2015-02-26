@@ -15,6 +15,11 @@
  * [Names](https://github.com/mindaptiv/Foster/wiki/Structures#names)
  * [Usability](https://github.com/mindaptiv/Foster/wiki/Structures#usability)
 * [struct displayStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-displaystruct)
+ * [Resolution](https://github.com/mindaptiv/Foster/wiki/Structures#resolution)
+ * [Parent](https://github.com/mindaptiv/Foster/wiki/Structures#parent)
+ * [Rotation](https://github.com/mindaptiv/Foster/wiki/Structures#rotation)
+ * [3D](https://github.com/mindaptiv/Foster/wiki/Structures#3d)
+
 
 ###struct cylonStruct
 cylonStruct acts as a container for holding user profile information, system settings, and hardware specifications, and should be compatible with Foster, as well as any other libraries as part of [the Final Five project.](https://github.com/mindaptiv/Foster/wiki/About)
