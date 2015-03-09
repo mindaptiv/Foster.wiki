@@ -10,9 +10,9 @@ For an in-depth list of the features new to this version, please read the [relea
 
 ###Foster v2.0: Marrow
 
-Download Source (.zip) COMING SOON
-Download Source (tar.gz) COMING SOON
-Release Notes COMING SOON
-Browse the Code COMING SOON
+Download Source (.zip) COMING SOON  
+Download Source (tar.gz) COMING SOON  
+Release Notes COMING SOON  
+Browse the Code COMING SOON  
 
 Marrow is currently in development.  Be sure to star [Foster](github.com/mindaptiv/foster) and follow [mindaptiv](github.com/mindaptiv) to stay up to date!
