@@ -52,6 +52,10 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 ### Builders
 Builder functions are similar to constructors.  They call various producers to create an object, and then return the fully formed structure for consumption by another method.
 * **struct cylonStruct buildTory()**
- * This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled many of the above [producer methods](https://github.com/mindaptiv/Foster/wiki/Methods#producers), finally returning the new cylonStruct.
+ * This function acts similar to a constructor for a cylonStruct.  The struct is initialized and then filled many of the above [producer methods](https://github.com/mindaptiv/Foster/wiki/Methods#producers), finally returning the new cylonStruct.
+
+* **struct deviceStruct buildDevice(Windows::Devices::Enumeration::DeviceInformation^ deviceInfo, unsigned int deviceType)**
+ * This function acts similar to a constructor for a deviceStruct.  If the provided type is for a display, mouse, keyboard, or controller, a short if clause creates a "default" definition for these device types, and then returns immediately.  Otherwise, the provided deviceInfo object is probed and any metadata retrieved is stored before returning the new struct.
+
 
 ### Kernel
