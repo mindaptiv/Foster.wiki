@@ -42,6 +42,11 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceKeyboardInformation(struct cylonStruct& tf)**
  * This function creates a new deviceStruct and stores it in the master devices list, but only if a keyboard is found via the Windows KeyboardCapabilities class.
 
+* **void produceControllerInformation(struct cylonStruct& tf)**
+ * This function iterates over all possible values of userIndex for XInput, ranging from 0 to XUSER_MAX_COUNT.  For each index, XInputGetState() is called.  If the result is successful for that index, a controllerStruct is created and filled with the appropriate metadata from the provided XINPUT_STATE object, as well as a "parent" deviceStruct to represent the controller in the master devices list for the given cylonStruct.  The deviceStruct's controllerIndex is set to the size of the controllers list for the cylonStruct, and then both objects are inserted into the appropriate lists.
+
+* **void produceTory(struct cylonStruct& tf)**
+ * This function calls all other producer functions on a given cylonStruct.
 
 
 ### Builders
