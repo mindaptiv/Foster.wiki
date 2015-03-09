@@ -1,4 +1,3 @@
-# About:
 ## The Final Five
 ![](http://i61.tinypic.com/rkookz.png)
 
