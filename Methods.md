@@ -27,9 +27,6 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceAccountPicture(struct cylonStruct& tf)**
  * This function retrieves the SmallImage format of the account picture for the presently logged-in user on the current machine.  For debugging purposes, the image's file type extension is also retrieved and converted into a wstring.  Both of these objects are then stored in the provided cylonStruct for later use.
 
-* **void produceDeviceInformation(struct cylonStruct& tf)**
- * This function retrieves a DeviceInformationCollection^ object containing DeviceInformation entries for all installed devices on the current machine using the FindAllAsync() method, and then sets the member data for installedDeviceCount and installDevices on the given cylonStruct.
-
 * **void produceDeviceTypeInformation(struct cylonStruct& tf, std::string type)**
  * This function retrieves a DeviceInformationCollection^ object like the previous method, but can filter results based on type (video capture, audio capture, audio render, image scanner, location aware, portable storage device, or all, where all recreates the results of the previous method).  It then sets the local device count and device collection variables for the specified type given in the string argument.
 
