@@ -95,6 +95,8 @@ cylonStruct acts as a container for holding user profile information, system set
  * _lowest address in memory that an application can access_
 * **void* maxAppAaddress**
  * _highest address in memory that an application can access_
+* **uint64 hertz**
+ * _minimum supported value for processor speed measured in hertz_s  
 
 ####Memory
 * **uint64 memoryBytes**
@@ -129,6 +131,13 @@ cylonStruct acts as a container for holding user profile information, system set
  * _total number of currently attached image scanning devices_
 * **std::list<struct deviceStruct> detectedDevices**
  * _doubly linked list filled with nodes of type [deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct), for holding all detected devices' metadata_
+* **std::list<struct displayStruct> displayDevices**
+ * _doubly linked list filled with nodes of type [displayStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-displayStruct), for holding all detected displays' metadata_
+* **std::list<struct controllerStruct> controllers**
+ * _doubly linked list filled with nodes of type [controllerStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-controllerStruct), for holding all detected controller's metadata_
+* **struct mouseStruct mice**
+ * _holds pooled metadata for all detected mice in a singular container_
+
 
 ####Error
 * **int32 error**
