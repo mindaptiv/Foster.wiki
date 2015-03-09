@@ -20,7 +20,12 @@
  * [Rotation](https://github.com/mindaptiv/Foster/wiki/Structures#rotation)
  * [3D](https://github.com/mindaptiv/Foster/wiki/Structures#3d)
 * [struct controllerStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-controllerstruct)
+ * [Parent](https://github.com/mindaptiv/Foster/wiki/Structures#parent-1)
+ * [Player](https://github.com/mindaptiv/Foster/wiki/Structures#player)
+ * [Buttons](https://github.com/mindaptiv/Foster/wiki/Structures#buttons)
 * [struct mouseStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-mousestruct)
+ * [Parent](https://github.com/mindaptiv/Foster/wiki/Structures#parent-2)
+ * [Properties](https://github.com/mindaptiv/Foster/wiki/Structures#properties)
 
 
 ###struct cylonStruct
