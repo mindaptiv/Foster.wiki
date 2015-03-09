@@ -33,6 +33,9 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceDeviceTypesInformation(struct cylonStruct& tf)**
  * This function calls produceDeviceTypeInformation for video capture, audio capture, audio render, location aware, portable storage, and image scanning devices and sets all of the local variables for the provided cylonStruct for each of the retrieved DeviceInformationCollection^ objects and their sizes. 
 
+* **void produceDisplayInformation(struct cylonStruct& tf)**
+ * This function builds a new instance of a displayStruct (for storing the metadata of the primary display device) using the Windows DisplayInformation class, and creates an additional "parent" deviceStruct to coincide with the master list of devices.  The deviceStruct's displayIndex value is set to the current size of the display devices list of the provided cylonStruct, and then both of the created structures are stored within the appropriately typed lists of the cylonStruct.
+
 ### Builders
 Builder functions are similar to constructors.  They call various producers to create an object, and then return the fully formed structure for consumption by another method.
 * **struct cylonStruct buildTory()**
