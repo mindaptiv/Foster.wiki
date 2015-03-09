@@ -138,7 +138,6 @@ cylonStruct acts as a container for holding user profile information, system set
 * **struct mouseStruct mice**
  * _holds pooled metadata for all detected mice in a singular container_
 
-
 ####Error
 * **int32 error**
  * _placeholder for returning errors_
@@ -202,7 +201,7 @@ displayStruct holds additional information for a display device not normally fou
 ####Variables
 ####Parent
 * **struct deviceStruct superDevice**
- * _a pointer to the displayStruct's parent deviceStruct container_
+ * _The displayStruct's parent deviceStruct container_
 
 ####Rotation
 * **unsigned int rotationPreference**
@@ -248,3 +247,33 @@ displayStruct holds additional information for a display device not normally fou
 ####3D
 * **bool isStereoscopicEnabled**
  * _true of stereoscopic 3D is enabled on the primary monitor, false otherwise_
+
+###struct controllerStruct
+controllerStruct acts as a container for holding specific information for a detected controller in a singular location.
+
+####Variables
+####Parent
+* **struct deviceStruct superDevice**
+ * _The corresponding deviceStruct for this controllerStruct_
+
+####Player
+* **unsigned in userIndex**
+ * _The player number of the controller_
+
+####Buttons
+* **DWORD packetNumber**
+ * _Used to track if changes to the controller have occurred between requests_
+* **WORD buttons**
+ * _Bit mask based on [Windows documentation](https://msdn.microsoft.com/en-us/library/windows/desktop/microsoft.directx_sdk.reference.xinput_gamepad(v=vs.85).aspx) that defines which buttons are currently being pressed_
+* **BYTE leftTrigger**
+ * _Value between 0 & 255 representing how far the left trigger is depressed_
+* **BYTE rightTrigger**
+ * _Value between 0 & 255 representing how far the right trigger is depressed_
+* **SHORT thumbLeftX**
+ * _Left thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
+* **SHORT thumbRightX**
+ * _Right thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
+* **SHORT thumbLeftY**
+ * _Left thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
+* **SHORT thumbRightY**
+ * _Right thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
