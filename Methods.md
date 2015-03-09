@@ -39,6 +39,11 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceMouseInformation(struct cylonStruct& tf)**
  * This function creates a new instance of a mouseStruct (for storing the metadata of all the available mice for the current machine) using the Windows MouseCapabilities class, and creates an additional "parent" deviceStruct to represent the mouseStruct in the master list of devices.  The deviceStruct is then inserted into the devices list for the provided cylonStruct.
 
+* **void produceKeyboardInformation(struct cylonStruct& tf)**
+ * This function creates a new deviceStruct and stores it in the master devices list, but only if a keyboard is found via the Windows KeyboardCapabilities class.
+
+
+
 ### Builders
 Builder functions are similar to constructors.  They call various producers to create an object, and then return the fully formed structure for consumption by another method.
 * **struct cylonStruct buildTory()**
