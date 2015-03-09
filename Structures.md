@@ -159,6 +159,13 @@ deviceStruct acts as a container for holding specific information for a detected
     * _6 = image scanner_
     * _7 = location aware_
     * _8 = display_
+    * _9 = mouse_
+    * _10 = keyboard_
+    * _11 = controller_
+* **unsigned int displayIndex**
+ * _denotes the index of this deviceStruct's corresponding displayStruct IFF its type is equal to 8, otherwise the value is defaulted to zero_
+* **unsigned int controllerIndex**
+ * _denotes the index of this deviceStruct's corresponding controllerStruct IFF its type is equal to 11, otherwise the value is defaulted to zero_
 
 ####Location
 * **unsigned int panelLocation**
