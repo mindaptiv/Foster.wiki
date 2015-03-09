@@ -5,7 +5,7 @@ The Cylon header contains [structure definitions](https://github.com/mindaptiv/F
 The Foster header plugs into several of the Windows headers and namespaces used by the [architecture](https://github.com/mindaptiv/foster/wiki/whiteboard) and provides the function prototypes for all of the [methods](https://github.com/mindaptiv/foster/wiki/methods) the Foster library boasts.
 
 ##Foster.cpp
-
+The Foster source file plugs into additional Windows libraries, and houses the actual implementations of all the functions prototyped in the Foster header.
 
 ##README.md
-
+Standard Github generated readme file with a basic mission statement and links to [documentation](https://github.com/mindaptiv/foster/wiki/home) and contact information.
