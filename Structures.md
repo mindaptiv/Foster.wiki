@@ -96,7 +96,7 @@ cylonStruct acts as a container for holding user profile information, system set
 * **void* maxAppAaddress**
  * _highest address in memory that an application can access_
 * **uint64 hertz**
- * _minimum supported value for processor speed measured in hertz_s  
+ * _minimum supported value for processor speed measured in hertz_  
 
 ####Memory
 * **uint64 memoryBytes**
@@ -277,3 +277,21 @@ controllerStruct acts as a container for holding specific information for a dete
  * _Left thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
 * **SHORT thumbRightY**
  * _Right thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
+
+###struct mouseStruct
+mouseStruct stores a pooled set of data on the capabilities of all attached/detected mice.
+
+####Variables
+####Parent
+* **struct deviceStruct superDevice**
+ * _The corresponding "parent" deviceStruct for the mouseStruct_
+
+####Properties
+* **bool anyRightLeftSwapped**
+ * _True if any of the attached mice have their left/right click buttons swapped, false otherwise_
+* **bool anyVerticalWheelPresent**
+ * _True if any of the attached mice have a vertical wheel, false otherwise_
+* **bool anyHorizontalWheelPresent**
+ * _True if any of the attached mice have a horizontal wheel, false otherwise_
+* **unsigned int maxNumberOfButtons**
+ * _The number of buttons found on the detected/attached mouse with the most buttons_
