@@ -15,4 +15,4 @@ Download Source (tar.gz) COMING SOON
 Release Notes COMING SOON  
 Browse the Code COMING SOON  
 
-Marrow is currently in development.  Be sure to star [Foster](github.com/mindaptiv/foster) and follow [mindaptiv](github.com/mindaptiv) to stay up to date!
+Marrow is currently in development.  Be sure to star [Foster](https://github.com/mindaptiv/foster) and follow [mindaptiv](https://github.com/mindaptiv) to stay up to date!
