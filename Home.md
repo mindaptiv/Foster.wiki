@@ -2,7 +2,7 @@ Welcome to the Foster wiki!
 
 # Index:
 ## Architecture:
-* Files
+* [Files](https://github.com/mindaptiv/Foster/wiki/Files)
 * [Whiteboard](https://github.com/mindaptiv/Foster/wiki/Whiteboard)
 
 ## Documentation:
