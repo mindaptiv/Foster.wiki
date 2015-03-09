@@ -2,7 +2,7 @@
 ## Foster.cpp
 * [Producers](https://github.com/mindaptiv/Foster/wiki/Methods#producers)
 * [Builders](https://github.com/mindaptiv/Foster/wiki/Methods#builders)
-* [Getters](https://github.com/mindaptiv/Foster/wiki/Methods#getters)
+* [Kernel](https://github.com/mindaptiv/Foster/wiki/Methods#kernel)
 
 ### Producers
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
@@ -40,3 +40,5 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 Builder functions are similar to constructors.  They call various producers to create an object, and then return the fully formed structure for consumption by another method.
 * **struct cylonStruct buildTory()**
  * This function acts a constructor for a new cylonStruct in the WinRT environment.  The struct is initialized and then filled many of the above [producer methods](https://github.com/mindaptiv/Foster/wiki/Methods#producers), finally returning the new cylonStruct.
+
+### Kernel
