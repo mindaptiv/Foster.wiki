@@ -9,7 +9,8 @@ Welcome to the Foster wiki!
 * [Methods](https://github.com/mindaptiv/Foster/wiki/Methods)
 * [Structures](https://github.com/mindaptiv/Foster/wiki/Structures)
 
-## Miscellaneous:
+## Project:
+* [Releases](https://github.com/mindaptiv/Foster/wiki/Releases)
 * [About](https://github.com/mindaptiv/Foster/wiki/About)
 
 # Goal:
