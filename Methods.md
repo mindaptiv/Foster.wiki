@@ -60,6 +60,13 @@ Builder functions are similar to constructors.  They call various producers to c
 * **struct controllerStruct buildController(struct deviceStruct superDevice, XINPUT_STATE state, DWORD userIndex)**
  * This function acts similar to a constructor for a controllerStruct.  It initializes a new controllerStruct, and then populates that struct with acquired values for the provided userIndex, superDevice, and state objects before finally returning the new struct.
 
+### Encoding
+* **std::string utf8_encode(const std::wstring &wstr)**
+ * This function converts a given wstring to a utf8 encoded std::string. [Via tfinniga at stackoverflow.](http://stackoverflow.com/a/3999597)
+
+* **std::wstring utf8_decode(const std::string &str)**
+ * This function converts a given string to a wstring. [Via tfinniga at stackoverflow.](http://stackoverflow.com/a/3999597)
+
 ### Kernel
 * **HMODULE GetKernelModule()**
  * This function allows produceMemoryInformation() to access Kernel32.lib from the WinRT context.  For more information, please see the [Ted's Blog](https://tedwvc.wordpress.com/2013/07/19/finding-the-kernel32-dll-module-handle-in-a-windows-store-app-using-approved-apis/) article on how this method works.
