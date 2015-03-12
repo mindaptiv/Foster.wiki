@@ -33,17 +33,17 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ####Variables
 ####Time
-* **unsigned int milliseconds**
+* **uint32_t milliseconds**
  * _current milliseconds for local time_
-* **unsigned int seconds**
+* **uint32_t seconds**
  * _current seconds for local time_
-* **unsigned int minutes**
+* **uint32_t minutes**
  * _current minutes for local time_
-* **unsigned int hours**
+* **uint32_t hours**
  * _current hours for local time, represented in 24 hour clock format_
 
 ####Date
-* **unsigned int day**
+* **uint32_t day**
  * _day of the week, supported values are:_
    * _0 = Sunday_
     * _1 = Monday_
@@ -52,9 +52,9 @@ cylonStruct acts as a container for holding user profile information, system set
     * _4 = Thursday_
     * _5 = Friday_
     * _6 = Saturday_
-* **unsigned int date**
+* **uint32_t date**
  * _today's date, 1-31_
-* **unsigned int month**
+* **uint32_t month**
  * _the current month, supported values are:
    * _1 = January_
     * _2 = February_
@@ -68,73 +68,73 @@ cylonStruct acts as a container for holding user profile information, system set
     * _10 = October_
     * _11 = November_
     * _12 = December_
-* **unsigned int year**
+* **uint32_t year**
  * _the current year, valid responses are 1601 until the cows come home_
 
 ####Time Zone
-* **unsigned int dst**
+* **uint32_t dst**
  * _denotes if time is current in DST mode, supported values are:_
    * _0 = standard time_
     * _1 = daylight time_ 
     * _otherwise = invalid_
-* **long timeZone**
+* **int32 timeZone**
  * _time zone bias expressed in minutes +/- UTC_
-* **std::wstring wTimeZoneName**
+* **std::string timeZoneName**
  * _standard abbreviation for time zone (EST, MST, etc.)_
 
 ####Processor
-* **unsigned short architecture**
+* **uint16_t architecture**
  * _architecture of the processor, supported values are:_
    * _0 = error/unknown/invalid_
     * _1 = x64_
     * _2 = ARM_
     * _3 = Itanium_ 
     * _4 = x86_
-* **unsigned short processorLevel**
+* **uint16_t processorLevel**
  * _placeholder for architecture-dependent processor level information provided by Windows, currently unused_
-* **unsigned long pageSize**
+* **uint32_t pageSize**
  * _page size utilized by processor, measured in bytes_
-* **unsigned long processorCount**
+* **uint32_t processorCount**
  * _number of processors detected on the current machine_
-* **unsigned long allocationGranularity**
+* **uint32_t allocationGranularity**
  * _granularity for starting address where virtual memory can be allocated_
-* **void* minAppAddress**
+* **uintptr_t minAppAddress**
  * _lowest address in memory that an application can access_
-* **void* maxAppAaddress**
+* **uintptr_t maxAppAaddress**
  * _highest address in memory that an application can access_
-* **uint64 hertz**
+* **uint64_t hertz**
  * _minimum supported value for processor speed measured in hertz_  
 
 ####Memory
-* **uint64 memoryBytes**
+* **uint64_t memoryBytes**
  * _the minimum supported RAM size (in bytes) for WinRT_
-* **unsigned int osArchitecture**
+* **uint32_t osArchitecture**
  * _operating system bit-level architecture, current supported values are:_
    * _32 = 32-bit OS_
     * _64 = 64-bit OS_
 
 ####Account Picture
-* **Windows::Storage::IStorageFile^ picture**
- * _container for the presently logged-in user's account picture_
-* **std::wstring pictureType**
+* **uintptr_t pictureLocation**
+ * _address value of pointer to a container for the presently logged-in user's account picture_
+* **std::string pictureType**
  * _gives the file extension of the picture variable, used for debugging purposes_
 
 ####Device Information
-* **unsigned int installedDeviceCount**
+* **uint32_t installedDeviceCount**
  * _total number of installed devices detected_
-* **unsigned int detectedDeviceCount**
+* **uint32_t detectedDeviceCount**
  * _total number of currently detected devices_
-* **unsigned int portableStorageCount**
+* **uint32_t portableStorageCount**
  * _total number of currently attached portable storage devices_
-* **unsigned int videoCount**
+* **uint32_t videoCount**
  * _total number of currently attached video capture devices_
-* **unsigned int micCount**
+* **uint32_t micCount**
  * _total number of currently attached audio capture devices_
-* **unsigned int speakerCount**
+* **uint32_t speakerCount**
  * _total number of currently attached audio rendering devices_
-* **unsigned int locationCount**
+* **uint32_t locationCount**
  * _total number of currently attached location aware devices_
-* **unsigned int scannerCount**
+* **uint32_t scannerCount**
  * _total number of currently attached image scanning devices_
 * **std::list<struct deviceStruct> detectedDevices**
  * _doubly linked list filled with nodes of type [deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct), for holding all detected devices' metadata_
@@ -154,7 +154,7 @@ deviceStruct acts as a container for holding specific information for a detected
 
 ####Variables
 ####Type
-* **unsigned int deviceType**
+* **uint32_t deviceType**
  * _denotes the type of device described in the deviceStruct.  Additionally used for polymorphic structs for more specific deviceTypes that "inherit" from deviceStruct.  Valid values include:_
    * _0 = erroneous type_
     * _1 = generic type_
@@ -168,13 +168,13 @@ deviceStruct acts as a container for holding specific information for a detected
     * _9 = mouse_
     * _10 = keyboard_
     * _11 = controller_
-* **unsigned int displayIndex**
+* **uint32_t displayIndex**
  * _denotes the index of this deviceStruct's corresponding displayStruct IFF its type is equal to 8, otherwise the value is defaulted to zero_
-* **unsigned int controllerIndex**
+* **uint32_t controllerIndex**
  * _denotes the index of this deviceStruct's corresponding controllerStruct IFF its type is equal to 11, otherwise the value is defaulted to zero_
 
 ####Location
-* **unsigned int panelLocation**
+* **uint32_t panelLocation**
  * _for built in devices, such as laptop webcams, this value denotes the location of the device on the computer, supported values are:_
    * _0 = error/invalid/unknown_
     * _1 = front_
@@ -183,24 +183,22 @@ deviceStruct acts as a container for holding specific information for a detected
     * _4 = bottom_
     * _5 = left_
     * _6 = right_
-* **bool inLid**
+* **uint32_t inLid**
  * _true if device is located in the lid of the computer, false otherwise_
-* **bool inDock**
+* **uint32_t inDock**
  * _true if device is located in the dock of the computer, false otherwise_
 
 ####Usability
-* **bool isEnabled**
+* **uint32_t isEnabled**
  * _true if the device is presently enabled, false otherwise_
-* **bool isDefault**
+* **uint32_t isDefault**
  * _true if the device is the default option for its device type, false otherwise_
 
 ####Names
-* **std::wstring wName**
+* **std::string wName**
  * _name of the device, a string of "0" denotes a device with no valid name found_
-* **std::wstring wID**
- * _unique ID of the device, a string of "0" denotes a device with no valid ID found_
-* **std::wstring wIcon**
- * _path of the icon image of a device, a string of "0" denotes a device with no valid icon path found, currently unused_
+* **std::string id**
+ * _unique ID of the device, a string of "0" denotes a device with no valid ID found__
 
 ###struct displayStruct
 displayStruct holds additional information for a display device not normally found in a deviceStruct, but contains a pointer to a deviceStruct so that its location may be used for the list of deviceStructs found in [cylonStruct.](https://github.com/mindaptiv/Foster/wiki/Structures#struct-cylonstruct)
@@ -211,21 +209,21 @@ displayStruct holds additional information for a display device not normally fou
  * _The displayStruct's parent deviceStruct container_
 
 ####Rotation
-* **unsigned int rotationPreference**
+* **uint32_t rotationPreference**
  * _the preferred rotation of the current app, supported values are:_
     * _0 = none_
      * _1 = landscape_
      * _2 = portrait_
      * _4 = flipped landscape_
      * _8 = flipped portrait_
-* **unsigned int currentRotation**
+* **uint32_t currentRotation**
  * _the current rotation of the primary monitor, supported values are:_
     * _0 = none_
      * _1 = landscape_
      * _2 = portrait_
      * _4 = flipped landscape_
      * _8 = flipped portrait_
-* **unsigned int nativeRotation**
+* **uint32_t nativeRotation**
  * _the native rotation of the primary monitor, supported values are:_
     * _0 = none_
      * _1 = landscape_
@@ -234,7 +232,7 @@ displayStruct holds additional information for a display device not normally fou
      * _8 = flipped portrait_
 
 ####Resolution
-* **unsigned int resolutionScale**
+* **uint32_t resolutionScale**
  * _the current scale of the resolution in reference to the size of the primary monitor, supported values are:_
     * _0 = invalid/unknown/error_
      * _100 = 100%_
@@ -244,15 +242,15 @@ displayStruct holds additional information for a display device not normally fou
      * _160 = 160%_
      * _180 = 180%_
      * _225 = presently unused but still a possible return value from Microsoft's API_
-* **float32 logicalDPI**
+* **float logicalDPI**
  * _the logical dots per inch of the primary monitor_
-* **float32 rawDPIX**
+* **float rawDPIX**
  * _the raw dots per inch across the width of the primary monitor_
-* **float32 rawDPIY**
+* **float rawDPIY**
  * _the raw dots per inch across the height of the primary monitor_
 
 ####3D
-* **bool isStereoscopicEnabled**
+* **uint32_t isStereoscopicEnabled**
  * _true of stereoscopic 3D is enabled on the primary monitor, false otherwise_
 
 ###struct controllerStruct
@@ -264,25 +262,25 @@ controllerStruct acts as a container for holding specific information for a dete
  * _The corresponding deviceStruct for this controllerStruct_
 
 ####Player
-* **unsigned in userIndex**
+* **uint32_t userIndex**
  * _The player number of the controller_
 
 ####Buttons
-* **DWORD packetNumber**
+* **uint32_t packetNumber**
  * _Used to track if changes to the controller have occurred between requests_
-* **WORD buttons**
+* **uint16_t buttons**
  * _Bit mask based on [Windows documentation](https://msdn.microsoft.com/en-us/library/windows/desktop/microsoft.directx_sdk.reference.xinput_gamepad(v=vs.85).aspx) that defines which buttons are currently being pressed_
-* **BYTE leftTrigger**
+* **int8 leftTrigger**
  * _Value between 0 & 255 representing how far the left trigger is depressed_
-* **BYTE rightTrigger**
+* **int8 rightTrigger**
  * _Value between 0 & 255 representing how far the right trigger is depressed_
-* **SHORT thumbLeftX**
+* **int16 thumbLeftX**
  * _Left thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
-* **SHORT thumbRightX**
+* **int16 thumbRightX**
  * _Right thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
-* **SHORT thumbLeftY**
+* **int16 thumbLeftY**
  * _Left thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
-* **SHORT thumbRightY**
+* **int16 thumbRightY**
  * _Right thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
 
 ###struct mouseStruct
@@ -294,11 +292,11 @@ mouseStruct stores a pooled set of data on the capabilities of all attached/dete
  * _The corresponding "parent" deviceStruct for the mouseStruct_
 
 ####Properties
-* **bool anyRightLeftSwapped**
+* **uint32_t anyRightLeftSwapped**
  * _True if any of the attached mice have their left/right click buttons swapped, false otherwise_
-* **bool anyVerticalWheelPresent**
+* **uint32_t anyVerticalWheelPresent**
  * _True if any of the attached mice have a vertical wheel, false otherwise_
-* **bool anyHorizontalWheelPresent**
+* **uint32_t anyHorizontalWheelPresent**
  * _True if any of the attached mice have a horizontal wheel, false otherwise_
-* **unsigned int maxNumberOfButtons**
+* **uint32_t maxNumberOfButtons**
  * _The number of buttons found on the detected/attached mouse with the most buttons_
