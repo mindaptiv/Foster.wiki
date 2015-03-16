@@ -3,7 +3,7 @@
 
 Foster is the first of a five platform project for profiling a user and their system for later use.  At the start of the project, the targeted operating systems to produce this functionality on included Windows 8.1, Windows XP, iOS 8.0, Ubuntu 14, & Android Jelly Bean.  This collection of operating systems was soon referred to as "The Final Five", which may come across as a little contradictory as its possible the scope of work may later expand to include additional platforms.
 
-### Phase 1: The "Hello's"
+### Phase 1: Hellos
 
 The first phase of the Final Five project consisted of getting small, easily deployed examples of the classic "HelloWorld" and spinning-3D cube ("HelloCube") for the five target platforms.  These were quick projects designed to test the various IDE's that will be used for the Final Five.  The Windows Store HelloCube was later modified locally to serve as a basic testing app for the Foster project.  The code for these projects was sourced from various example projects and q/a threads across the Internet and was personalized only in some instances as a learning exercise.  The 10 test project's have been committed to mindaptiv's github account for sharing/testing purposes between different machines:  
 
