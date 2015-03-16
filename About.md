@@ -21,7 +21,13 @@ The first phase of the Final Five project consisted of getting small, easily dep
 ### Phase 2: BSG
 ![](http://i57.tinypic.com/1yk9kj.jpg)
 
-The term "Final Five" is drawn from the rebooted Battlestar Galactica series, wherein the reveal of the "final five" humanoid Cylons was a major plot point towards the end of the show's run.  The five library projects take their names from these characters.  
+The term "Final Five" is drawn from the rebooted Battlestar Galactica series, wherein the reveal of the "final five" humanoid Cylons was a major plot point towards the end of the show's run.  The five library projects take their names from these characters:  
+
+* [Foster](github.com/mindaptiv/foster)
+* [Saul](github.com/mindaptiv/saul)
+* Anderson
+* Tyrol
+* Ellen
 
 ### The Tighs
 ![](http://i60.tinypic.com/2u8b0bq.jpg)
