@@ -16,3 +16,8 @@ For an in-depth list of the features new to this version, please read the [relea
 [Browse the Code](https://github.com/mindaptiv/Foster/tree/v2.0)  
 
 Marrow is a rapidly refined version of the Foster library in support of the Final Five project set. Marrow seeks out data from various Windows API's that are accessible to Metro/WinRT applications. Upon retrieval, Marrow converts all of the data from Microsoft specific classes and typings to platform agnostic typings with documented mappings. The translated data is then stored in portable struct for later use, with the added bonus of portability. For a few cases where Foster does not have permission to access certain system information due to the constraints of WinRT, it will return the minimum possible value to run Windows 8.1 (i.e. 1GHz for processor speed).
+
+###Foster v3.0: Sinew
+Coming soon!
+
+Sinew is currently in development.  Be sure to star [Foster](github.com/mindaptiv/foster), and follow [mindaptiv](github.com/mindaptiv) to stay up to date!
