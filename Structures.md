@@ -45,13 +45,14 @@ cylonStruct acts as a container for holding user profile information, system set
 ####Date
 * **uint32_t day**
  * _day of the week, supported values are:_
-   * _0 = Sunday_
-    * _1 = Monday_
-    * _2 = Tuesday_
-    * _3 = Wednesday_
-    * _4 = Thursday_
-    * _5 = Friday_
-    * _6 = Saturday_
+   * _1 = Sunday_
+    * _2 = Monday_
+    * _3 = Tuesday_
+    * _4 = Wednesday_
+    * _5 = Thursday_
+    * _6 = Friday_
+    * _7 = Saturday_
+    * _0 = error/invalid/missing_
 * **uint32_t date**
  * _today's date, 1-31_
 * **uint32_t month**
