@@ -57,6 +57,7 @@ cylonStruct acts as a container for holding user profile information, system set
  * _today's date, 1-31_
 * **uint32_t month**
  * _the current month, supported values are:
+   * _0 = error/invalid/missing_
    * _1 = January_
     * _2 = February_
     * _3 = March_
@@ -84,15 +85,10 @@ cylonStruct acts as a container for holding user profile information, system set
  * _standard abbreviation for time zone (EST, MST, etc.)_
 
 ####Processor
-* **uint16_t architecture**
- * _architecture of the processor, supported values are:_
-   * _0 = error/unknown/invalid_
-    * _1 = x64_
-    * _2 = ARM_
-    * _3 = Itanium_ 
-    * _4 = x86_
+* **std::string architecture**
+ * _architecture of the processor_
 * **uint16_t processorLevel**
- * _placeholder for architecture-dependent processor level information provided by Windows, currently unused_
+ * _placeholder for architecture-dependent processor level information provided by Windows_
 * **uint32_t pageSize**
  * _page size utilized by processor, measured in bytes_
 * **uint32_t processorCount**
