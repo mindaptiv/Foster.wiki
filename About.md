@@ -27,7 +27,7 @@ The term "Final Five" is drawn from the rebooted Battlestar Galactica series, wh
 * [Saul](github.com/mindaptiv/saul)
 * Anderson
 * Tyrol
-* Ellen
+* [Ellen](github.com/mindaptiv/ellen)
 
 ### The Tighs
 ![](http://i60.tinypic.com/2u8b0bq.jpg)
