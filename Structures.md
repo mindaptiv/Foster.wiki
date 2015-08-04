@@ -115,6 +115,8 @@ cylonStruct acts as a container for holding user profile information, system set
  * _address value of pointer to a container for the presently logged-in user's account picture_
 * **std::string pictureType**
  * _gives the file extension of the picture variable, used for debugging purposes_
+* **std::string picturePath**
+ * _denotes the file path to user profile picture_
 
 ####Device Information
 * **uint32_t installedDeviceCount**
