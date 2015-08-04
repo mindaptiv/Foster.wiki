@@ -60,8 +60,11 @@ Builder functions are similar to constructors.  They call various producers to c
 * **struct controllerStruct buildController(struct deviceStruct superDevice, XINPUT_STATE state, DWORD userIndex)**
  * This function acts similar to a constructor for a controllerStruct.  It initializes a new controllerStruct, and then populates that struct with acquired values for the provided userIndex, superDevice, and state objects before finally returning the new struct.
 
-* **struct buildDisplay(struct deviceStruct superDevice, Windows::Graphics::Display::DisplayInformation^ displayInformation)
- * This function acts similar to a construct for a displayStruct.  It initializes a new displayStruct, and then populates that struct with acquired values for the provided superDevice and displayInformation objects before finally returning the new struct.
+* **struct buildDisplay(struct deviceStruct superDevice, Windows::Graphics::Display::DisplayInformation^ displayInformation)**
+ * This function acts similar to a constructor for a displayStruct.  It initializes a new displayStruct, and then populates that struct with acquired values for the provided superDevice and displayInformation objects before finally returning the new struct.
+
+* **struct buildStorage(Windows::Devices::Enumeration::DeviceInformation^ deviceInfo, struct deviceStruct superDevice)**
+ * This function acts similar to a constructor for a storageStruct.  It initializes a new storageStruct, and then populates that struct with acquired values from the provided superDevice and deviceInfo objects before finally returning the new struct.  Fields that are unused in the Windows 8.1 portion of the Final Five project are set to a default value.
 
 ### Encoding
 * **std::string utf8_encode(const std::wstring &wstr)**
