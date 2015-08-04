@@ -55,7 +55,7 @@ Builder functions are similar to constructors.  They call various producers to c
  * This function acts similar to a constructor for a cylonStruct.  The struct is initialized and then filled many of the above [producer methods](https://github.com/mindaptiv/Foster/wiki/Methods#producers), finally returning the new cylonStruct.
 
 * **struct deviceStruct buildDevice(Windows::Devices::Enumeration::DeviceInformation^ deviceInfo, unsigned int deviceType)**
- * This function acts similar to a constructor for a deviceStruct.  If the provided type is for a display, mouse, keyboard, or controller, a short if clause creates a "default" definition for these device types, and then returns immediately.  Otherwise, the provided deviceInfo object is probed and any metadata retrieved is stored before returning the new struct.
+ * This function acts similar to a constructor for a deviceStruct.  If the provided type is for a display, mouse, keyboard, or controller, a short if clause creates a "default" definition for these device types, and then returns immediately.  Otherwise, the provided deviceInfo object is probed and any metadata retrieved is stored before returning the new struct.  Fields that are not used in the Windows 8.1 context of the Final Five project (like vendorID) are set to a default.
 
 * **struct controllerStruct buildController(struct deviceStruct superDevice, XINPUT_STATE state, DWORD userIndex)**
  * This function acts similar to a constructor for a controllerStruct.  It initializes a new controllerStruct, and then populates that struct with acquired values for the provided userIndex, superDevice, and state objects before finally returning the new struct.
