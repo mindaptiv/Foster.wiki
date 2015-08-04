@@ -151,7 +151,7 @@ cylonStruct acts as a container for holding user profile information, system set
  * _doubly linked list filled with nodes of type [controllerStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-controllerstruct), for holding all detected controller's metadata_
 * **std::list<struct sensorStruct> sensors**
  * _doubly linked list filled with nodes of type [sensorStruct](github.com/mindaptiv/foster/wiki/structures#struct-sensorstruct), for holding all detected sensor's metadata_
-* **std::list<struct storageStruct> storageDevices**
+* **std::list<struct storageStruct> storages**
  * _doubly linked list filled with nodes of type [storageStruct](github.com/mindaptiv/foster/wiki/structures#struct-storagestruct), for holding all detected storage device metadata_
 * **struct mouseStruct mice**
  * _holds pooled metadata for all detected mice in a singular container_
