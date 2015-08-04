@@ -26,6 +26,8 @@
 * [struct mouseStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-mousestruct)
  * [Parent](https://github.com/mindaptiv/Foster/wiki/Structures#parent-2)
  * [Properties](https://github.com/mindaptiv/Foster/wiki/Structures#properties)
+* [struct sensorStruct](github.com/mindaptiv/Foster/wiki/Structures#struct-sensorstruct)
+* [struct storageStruct](github.com/mindaptiv/Foster/wiki/Structures#struct-storageStruct)
 
 
 ###struct cylonStruct
@@ -317,3 +319,56 @@ mouseStruct stores a pooled set of data on the capabilities of all attached/dete
  * _True if any of the attached mice have a horizontal wheel, false otherwise_
 * **uint32_t maxNumberOfButtons**
  * _The number of buttons found on the detected/attached mouse with the most buttons_
+
+###struct storageStruct
+storageStruct stores data specific to certain devices that are used for storage capabilities.
+
+####Variables
+####Parent
+* **struct deviceStruct superDevice**
+ * _The corresponding "parent" device for the storageStruct_
+
+####Properties
+* **std::string path**
+ * _The path in the OS file system to the storage drive location._
+* **uint64_t bytesAvails**
+ * _The space free in the storage drive measured in bytes_
+* **uint64_t totalBytes**
+ * _The total size in bytes of the storage drive_
+* **uint32_t isEmulated**
+ * _If the storage drive is emulated, 0 for no/unknown, 1 for yes_
+
+###struct sensorStruct
+
+####Variables
+####Parent
+* **struct deviceStruct superDevice**
+ * _The corresponding "parent" device for the sensorStruct_
+
+####Properties
+* **uint32_t minDelay**
+ * _The minimum delay allowed between two events, measured in microseconds. This value may also be 0 if the sensor only returns new data when actively observing a change in its readings._
+* **uint32_t type**
+ * _The specific type of sensor this object holds data for, based on the Android mapping found [here](http://developer.android.com/reference/android/hardware/Sensor.html)._
+* **uint32_t version**
+ * _The release number of the given sensor._
+* **std::string vendor**
+ * _The name of the vendor for the given sensor._
+* **std::string name**
+ * _The name of the given sensor._
+* **float power**
+ * _The power drawn by the sensor, measured in mA_
+* **float resolution**
+ * _The resolution the scanner uses for scans_
+* **uint32_t fifoMaxEventCount**
+ * _The max number of events the sensor can have batched, a value of 0 indicates batch mode is not supported, this value is not guaranteed as other sensors may share the same batch space at run time_
+* **uint32_t fifoReservedEventCount**
+ * _Guaranteed minimum number of FIFO events for the sensor that can be batch_
+* **std::string stringType**
+ * _A string representation of the sensor's type_
+* **uint32_t maxDelay**
+ * _The delay between two sensor events measured in microseconds for the lowest frequency the given sensor cna operate with.  Used only for continuous and on-change sensors, and invalid when less than 1.
+* **uint32_t reportingMode**
+ * _The reporting mode for the given sensor, based on the Android mapping found [here](http://developer.android.com/reference/android/hardware/Sensor.html#getFifoMaxEventCount())_
+* **uint32_t isWakeUpSensor**
+ * _Denotes if the given sensor is a wake up sensor, 1 for yes, 0 for no/unknown_
