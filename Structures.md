@@ -285,17 +285,17 @@ controllerStruct acts as a container for holding specific information for a dete
  * _Used to track if changes to the controller have occurred between requests_
 * **uint16_t buttons**
  * _Bit mask based on [Windows documentation](https://msdn.microsoft.com/en-us/library/windows/desktop/microsoft.directx_sdk.reference.xinput_gamepad(v=vs.85).aspx) that defines which buttons are currently being pressed_
-* **int8 leftTrigger**
+* **float leftTrigger**
  * _Value between 0 & 255 representing how far the left trigger is depressed_
-* **int8 rightTrigger**
+* **float rightTrigger**
  * _Value between 0 & 255 representing how far the right trigger is depressed_
-* **int16 thumbLeftX**
+* **float thumbLeftX**
  * _Left thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
-* **int16 thumbRightX**
+* **float thumbRightX**
  * _Right thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
-* **int16 thumbLeftY**
+* **float thumbLeftY**
  * _Left thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
-* **int16 thumbRightY**
+* **float thumbRightY**
  * _Right thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
 
 ###struct mouseStruct
