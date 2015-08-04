@@ -255,16 +255,8 @@ displayStruct holds additional information for a display device not normally fou
      * _8 = flipped portrait_
 
 ####Resolution
-* **uint32_t resolutionScale**
- * _the current scale of the resolution in reference to the size of the primary monitor, supported values are:_
-    * _0 = invalid/unknown/error_
-     * _100 = 100%_
-     * _120 = 120%_
-     * _140 = 140%_
-     * _150 = 150%_
-     * _160 = 160%_
-     * _180 = 180%_
-     * _225 = presently unused but still a possible return value from Microsoft's API_
+* **float resolutionScale**
+ * _the current scale of the resolution in reference to the size of the primary monitor as a decimal multiplier_
 * **float logicalDPI**
  * _the logical dots per inch of the primary monitor_
 * **float rawDPIX**
