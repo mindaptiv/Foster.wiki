@@ -169,6 +169,11 @@ deviceStruct acts as a container for holding specific information for a detected
  * _denotes the index of this deviceStruct's corresponding displayStruct IFF its type is equal to 8, otherwise the value is defaulted to zero_
 * **uint32_t controllerIndex**
  * _denotes the index of this deviceStruct's corresponding controllerStruct IFF its type is equal to 11, otherwise the value is defaulted to zero_
+* **uint32_t storageIndex**
+ * _denotes the index of this deviceStruct's corresponding storageStruct IFF its type is equal to 4. otherwise the value is defaulted to zero_
+* **uint32_t sensorIndex**
+ * _denotes the index of this deviceStruct's corresponding sensorStruct IFF its type is equal to 19, otherwise the value is defaulted to zereo_
+
 
 ####Location
 * **uint32_t panelLocation**
@@ -184,6 +189,13 @@ deviceStruct acts as a container for holding specific information for a detected
  * _true if device is located in the lid of the computer, false otherwise_
 * **uint32_t inDock**
  * _true if device is located in the dock of the computer, false otherwise_
+* **uint32_t orientation**
+ * _the current rotation of the device, supported values are:_
+  * _0 = no rotation_
+  * _1 = landscape_
+  * _2 = portrait_
+  * _4 = flipped landscape_
+  * _8 = flipped portrait_
 
 ####Usability
 * **uint32_t isEnabled**
