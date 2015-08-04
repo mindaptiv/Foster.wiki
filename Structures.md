@@ -109,6 +109,12 @@ cylonStruct acts as a container for holding user profile information, system set
  * _operating system bit-level architecture, current supported values are:_
    * _32 = 32-bit OS_
     * _64 = 64-bit OS_
+* **uint32_t lowMemory**
+ * _denotes if the machine is running low on memory, currently unused in the Windows 8.1 portion of the Final Five project_
+* **uint32_t threshold**
+ * _the threshold, measured in bytes that determines when the machine is running low on memory, currently unused in the Windows 8.1 portion of the Final Five project_
+* **uint32_t bytesAvails**
+ * _denotes the amount of memory that is currently available to use, currently unused in the Windows 8.1 portion of the Final Five project_
 
 ####Account Picture
 * **uintptr_t pictureLocation**
