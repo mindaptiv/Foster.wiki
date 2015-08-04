@@ -60,6 +60,9 @@ Builder functions are similar to constructors.  They call various producers to c
 * **struct controllerStruct buildController(struct deviceStruct superDevice, XINPUT_STATE state, DWORD userIndex)**
  * This function acts similar to a constructor for a controllerStruct.  It initializes a new controllerStruct, and then populates that struct with acquired values for the provided userIndex, superDevice, and state objects before finally returning the new struct.
 
+* **struct buildDisplay(struct deviceStruct superDevice, Windows::Graphics::Display::DisplayInformation^ displayInformation)
+ * This function acts similar to a construct for a displayStruct.  It initializes a new displayStruct, and then populates that struct with acquired values for the provided superDevice and displayInformation objects before finally returning the new struct.
+
 ### Encoding
 * **std::string utf8_encode(const std::wstring &wstr)**
  * This function converts a given wstring to a utf8 encoded std::string. [Via tfinniga at stackoverflow.](http://stackoverflow.com/a/3999597)
