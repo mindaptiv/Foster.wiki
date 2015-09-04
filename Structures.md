@@ -278,7 +278,7 @@ controllerStruct acts as a container for holding specific information for a dete
 
 ####Player
 * **uint32_t userIndex**
- * _The player number of the controller_
+ * _The player number of the controller, numbered 0-3_
 
 ####Buttons
 * **uint32_t packetNumber**
