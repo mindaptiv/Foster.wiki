@@ -1,7 +1,7 @@
 ## The Final Five
 ![](http://i61.tinypic.com/rkookz.png)
 
-Foster is the first of a five platform project for profiling a user and their system for later use.  At the start of the project, the targeted operating systems to produce this functionality on included Windows 8.1, Windows XP, iOS 8.0, Ubuntu 14, & Android Jelly Bean.  This collection of operating systems was soon referred to as "The Final Five", which may come across as a little contradictory as its possible the scope of work may later expand to include additional platforms.
+Foster is the first of a five platform project for profiling a user and their system for later use.  At the start of the project, the targeted operating systems to produce this functionality on included Windows 8.1, Windows XP, iOS 8.0, Ubuntu 14, & Android Jelly Bean.  This collection of operating systems was soon referred to as "The Final Five", which may come across as a little contradictory as its possible the scope of work may later expand to include additional platforms.  The overall work is referred to collectively as "Centurion".
 
 ### Phase 1: Hellos
 
