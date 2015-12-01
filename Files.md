@@ -11,6 +11,7 @@ _"Bad becomes good," - Tory Foster_
 The Foster header plugs into several of the Windows headers and namespaces used by the [architecture](https://github.com/mindaptiv/foster/wiki/whiteboard) and provides the function prototypes for all of the [methods](https://github.com/mindaptiv/foster/wiki/methods) the Foster library boasts.
 
 ##Foster.cpp
+![tory02](https://cloud.githubusercontent.com/assets/2531841/11514902/312a73d8-9838-11e5-90bc-38bd72561828.jpg)  
 The Foster source file plugs into additional Windows libraries, and houses the actual implementations of all the functions prototyped in the Foster header.
 
 ##README.md
