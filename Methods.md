@@ -6,6 +6,7 @@
 * [Kernel](https://github.com/mindaptiv/Foster/wiki/Methods#kernel)
 * [Debugging](https://github.com/mindaptiv/Foster/wiki/Methods#debugging)
 * [Tory Helper Class](https://github.com/mindaptiv/Foster/wiki/Methods#tory)
+* [Updaters](https://github.com/mindaptiv/Foster/wiki/Methods#updaters)
 
 ### Producers
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
