@@ -71,7 +71,10 @@ Builder functions are similar to constructors.  They call various producers to c
  * This function also builds a deviceStruct, but only to act as a parent superDevice for a controllerStruct.  The name is hardcoded as `"XINPUT CONTROLLER #" + userIndex`, the device id fields are set to the value of usderIndex, and a check is run to determine if the controller belongs to player 1 to set the userIndex field.  All other fields are set to default values.
 
 * **struct controllerStruct buildController(struct deviceStruct superDevice, XINPUT_STATE state, DWORD userIndex)**
- * This function acts similar to a constructor for a controllerStruct.  It initializes a new controllerStruct, and then populates that struct with acquired values for the provided userIndex, superDevice, and state objects before finally returning the new struct.
+ * This function acts similar to a constructor for a controllerStruct.  It initializes a new controllerStruct, and then populates that struct with acquired values for the provided userIndex, superDevice, and state objects (normalizing the state values to match the mappings and value ranges used in Cylon.h) before finally returning the new struct.  Warning: this builder is meant to be used with the outdated XINPUT-based produceControllerInformation(), for a safer builder method use the below builder-
+
+* **struct controllerStruct buildController(struct deviceStruct superDevice, uint32_t userIndex, GamepadReading buttons)**
+ * This function creates a controllerStruct, populates it with the trigger/axes values supplied in the buttons argument, as well as setting the id, userIndex, and superDevice fields from the remaining arguments.  The controllerStruct's buttons mask is zeroed out and then updateControllerState() is called on the controller and provided buttons argument to set the structs mask before returning the completed struct.
 
 * **struct buildDisplay(struct deviceStruct superDevice, Windows::Graphics::Display::DisplayInformation^ displayInformation)**
  * This function acts similar to a constructor for a displayStruct.  It initializes a new displayStruct, and then populates that struct with acquired values for the provided superDevice and displayInformation objects before finally returning the new struct.
