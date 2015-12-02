@@ -67,6 +67,9 @@ Builder functions are similar to constructors.  They call various producers to c
 * **struct deviceStruct buildDevice(Windows::Devices::Enumeration::DeviceInformation^ deviceInfo, unsigned int deviceType)**
  * This function acts similar to a constructor for a deviceStruct.  If the provided type is for a display, mouse, keyboard, or controller, a short if clause creates a "default" definition for these device types, and then returns immediately.  Otherwise, the provided deviceInfo object is probed and any metadata retrieved is stored before returning the new struct.  Fields that are not used in the Windows 8.1 context of the Final Five project (like vendorID) are set to a default.
 
+* **struct deviceStruct buildDevice(uint32_t userIndex)**
+ * This function also builds a deviceStruct, but only to act as a parent superDevice for a controllerStruct.  The name is hardcoded as `"XINPUT CONTROLLER #" + userIndex`, the device id fields are set to the value of usderIndex, and a check is run to determine if the controller belongs to player 1 to set the userIndex field.  All other fields are set to default values.
+
 * **struct controllerStruct buildController(struct deviceStruct superDevice, XINPUT_STATE state, DWORD userIndex)**
  * This function acts similar to a constructor for a controllerStruct.  It initializes a new controllerStruct, and then populates that struct with acquired values for the provided userIndex, superDevice, and state objects before finally returning the new struct.
 
