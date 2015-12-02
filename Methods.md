@@ -74,7 +74,7 @@ Builder functions are similar to constructors.  They call various producers to c
  * This function acts similar to a constructor for a displayStruct.  It initializes a new displayStruct, and then populates that struct with acquired values for the provided superDevice and displayInformation objects before finally returning the new struct.
 
 * **struct buildStorage(Windows::Devices::Enumeration::DeviceInformation^ deviceInfo, struct deviceStruct superDevice)**
- * This function acts similar to a constructor for a storageStruct.  It initializes a new storageStruct, and then populates that struct with acquired values from the provided superDevice and deviceInfo objects before finally returning the new struct.  Fields that are unused in the Windows 8.1 portion of the Final Five project are set to a default value.
+ * This function acts similar to a constructor for a storageStruct.  It initializes a new storageStruct, and then populates that struct with acquired values from the provided superDevice and deviceInfo objects before finally returning the new struct.  Fields that are unavailable in a UWP context are set to a default value.
 
 ### Encoding
 * **std::string utf8_encode(const std::wstring &wstr)**
