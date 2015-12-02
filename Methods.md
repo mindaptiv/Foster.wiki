@@ -52,8 +52,11 @@ Producer functions make calls to WinRT and supported Win32 API's to get relevant
 * **void produceGamepadInformation(struct cylonStruct& tf)**
  * This method begins by setting the gamepad tracking enum "gamepadState", declared in Foster.cpp, to STARTED, defaulting the presentGamepadsAdded int to 0, and lowering the controllersPurged flag.  New event handlers are added for when a Gamepad object is removed or added to the computer at runtime (see OnGamepadAdded/Removed for more info).  The method then iterates over the size of the Gaming::Gamepads field, and retrieves a reading for every value over the range of that value.  deviceStruct and controllerStruct objects are then built, and placed into their respective lists in the given cylonStruct.  Finally, the lists are synchronized with each other and the method returns.
 
+* **void produceLog(struct cylonStruct& tf)**
+ * This method prints out a detailed report of all of the metadata for a given cylonStruct, and its associated device lists.
+
 * **void produceTory(struct cylonStruct& tf)**
- * This function calls all other producer functions on a given cylonStruct.
+ * This function calls all other producer functions on a given cylonStruct, excluding produceLog() (commented out but can be re-enabled for debugging purproses) and produceControllerInformation() (replaced by produceGamepadInformation() in produceDeviceTypes()).
 
 
 ### Builders
