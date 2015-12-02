@@ -109,3 +109,5 @@ These methods reside in the Centurion::Tory namespace and are member methods of 
 * **void syncTory(struct cylonStruct& tf, Centurion::Tory^ tory)**
  * This method checks if the InfoReady flag of the provided Tory argument is raised, and that the InfoCopied flag is still lowered.  If these conditions are both true, the cylonStruct copies data from the Tory argument to populate its pictureLocation and username fields.  The cylonStruct then has a custom path built for it using the newly retrieved username data for its picturePath field.  Finally, the Tory InfoCopied flag is raised.
 
+* **void updateFoster(struct cylonStruct& tf, Centurion::Tory^ tory)**
+ * This method can be called in a update loop for your main app to get newer information into the cylonStruct.  It will attempt to synchronize the cylonStruct and a helper Tory object to get user information (if it has not done so already), as well as get new information for the system memory, time, date, and gamepad states.
