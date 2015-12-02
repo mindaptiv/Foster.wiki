@@ -111,3 +111,6 @@ These methods reside in the Centurion::Tory namespace and are member methods of 
 
 * **void updateFoster(struct cylonStruct& tf, Centurion::Tory^ tory)**
  * This method can be called in a update loop for your main app to get newer information into the cylonStruct.  It will attempt to synchronize the cylonStruct and a helper Tory object to get user information (if it has not done so already), as well as get new information for the system memory, time, date, and gamepad states.
+
+* **void updateControllerState(struct controllerStruct& controller, GamepadReading buttons)
+ * This method parses a GamepadReading object, and then updates the trigger, axis, and button fields of the provided controllerStruct to match the data found in the reading.
