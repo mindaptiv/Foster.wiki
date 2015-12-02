@@ -2,7 +2,9 @@
 ## Foster.cpp
 * [Producers](https://github.com/mindaptiv/Foster/wiki/Methods#producers)
 * [Builders](https://github.com/mindaptiv/Foster/wiki/Methods#builders)
+* [Encoding](https://github.com/mindaptiv/Foster/wiki/Methods#encoding)
 * [Kernel](https://github.com/mindaptiv/Foster/wiki/Methods#kernel)
+* [Debugging](https://github.com/mindaptiv/Foster/wiki/Methods#debugging)
 
 ### Producers
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
@@ -75,4 +77,8 @@ Builder functions are similar to constructors.  They call various producers to c
 
 ### Kernel
 * **HMODULE GetKernelModule()**
- * This function allows produceMemoryInformation() to access Kernel32.lib from the WinRT context.  For more information, please see the [Ted's Blog](https://tedwvc.wordpress.com/2013/07/19/finding-the-kernel32-dll-module-handle-in-a-windows-store-app-using-approved-apis/) article on how this method works.
+ * This function allows produceMemoryInformation() to access Kernel32.lib from the WinRT context.  For more information, please see the [Ted's Blog](https://tedwvc.wordpress.com/2013/07/19/finding-the-kernel32-dll-module-handle-in-a-windows-store-app-using-approved-apis/) article on how this method works.  This method MAY not pass Windows Store submissions, so use at your own discretion.
+
+### Debugging
+* **void debug(wstring str)**
+ * This function takes a wstring and prints it to the console utilizing a wostringstream and the MS OutputDebugStringW method.
