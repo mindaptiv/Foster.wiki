@@ -7,6 +7,7 @@
 * [Debugging](https://github.com/mindaptiv/Foster/wiki/Methods#debugging)
 * [Tory Helper Class](https://github.com/mindaptiv/Foster/wiki/Methods#tory)
 * [Updaters](https://github.com/mindaptiv/Foster/wiki/Methods#updaters)
+* [Listeners](https://github.com/mindaptiv/Foster/wiki/Methods#listeners)
 
 ### Producers
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
@@ -120,3 +121,11 @@ These methods reside in the Centurion::Tory namespace and are member methods of 
 
 * **void updateGamepadInformation(struct cylonStruct& tf)**
  * This method checks the status of the gamepadState enum declared in Foster.cpp to see if a controller was either removed or if all were removed. If either condition is true as well as the controllersPurged flag being false, the method raises that flag to true, clears the controllers list of the cylonStruct, and erases any deviceStructs in detectedDevices that are of CONTROLLER_TYPE.  If the method determines that the gamepadState enum is set to STARTED, it iterates over the size of the Gamepads value in the Gamepad namespace, and prepares a found flag.  A GamepadReading is also retrieved for each possible index value.  The code then iterates over the controllers list and, for matching userIndexes, raises the found flag, and updates the controllerStruct using the udpateControllerState() method.  If the found flag is never raised, a new deviceStruct and controllerStruct are created and inserted into the appropriate lists of the cylonStruct, and the lists are synchronized. 
+
+### Listeners
+
+* **void OnGamepadAdded(_In_ Object^ sender, _In_ Gamepad^ gamepad)**
+ * This method fires whenever the Windows Gaming Input namespace detects a gamepad has been attached to the current machine.  The call increments the presentGamepadsAdded value declared in Foster.cpp, and checks the value and state of gamepadState.  If the total count is now 1, and the state was ALL_REMOVED, the state is changed to STARTED and the controllersPurged flag is lowered, signaling that the Windows API now recognizes that controllers are available.
+
+* **void OnGamepadRemoved(_In_ Object^ sender, _In_ Gamepad^ gamepad)**
+ * This method fires whenever the Windows Gaming Input namespace detects a gamepad has been removed from the current machine.  The call decrements the presentGamepadsAdded value declared in Foster.cpp, and checks the value to determine the next state.  If the value remains greater than zero, the gamepadState enum is set to REMOVED, since gamepads that are removed in certain orders become unresponsive (i.e., if you have 2 controllers attached, and player 1 disconnects, the code still detects 1 controller, but that controller becomes unresponsive, this is why an effort was made to shift away from XINPUT as cases like these would cause the code to throw an exception).  If the presentGamepadsAdded value is found to be 0, the gamepadState value is set to ALL_REMOVED.
