@@ -5,6 +5,7 @@
 * [Encoding](https://github.com/mindaptiv/Foster/wiki/Methods#encoding)
 * [Kernel](https://github.com/mindaptiv/Foster/wiki/Methods#kernel)
 * [Debugging](https://github.com/mindaptiv/Foster/wiki/Methods#debugging)
+* [Tory Helper Class](https://github.com/mindaptiv/Foster/wiki/Methods#tory)
 
 ### Producers
 Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
@@ -96,3 +97,9 @@ Builder functions are similar to constructors.  They call various producers to c
 ### Debugging
 * **void debug(wstring str)**
  * This function takes a wstring and prints it to the console utilizing a wostringstream and the MS OutputDebugStringW method.
+
+### Tory
+These methods reside in the Centurion::Tory namespace and are member methods of the Tory helper class used for getting some of the asynchronously returned data from certain UWP calls for use with a cylonStruct.
+
+* **void Centurion::Tory::grabUserInfo()**
+ * This method starts by creating a task to call FindAllAsync() from the User namespace.  Upon completion, the returned value is stored in an IVectorView<User^>^ object.  A vector of type task<Object^> is created for the size of the IVectorView, and then transformed into an array of type User^.  A new task is created to retrieve the Display_Name property of the User^ object via its GetPropertyAsync() method.  When all tasks are completed, the display name is converted to a String^ using safe_cast from the results of the asynchronous operation.  If the display name is found to be empty, the CylonName, NonRoamableId, PictureStream and PictureLocation fields of the calling Tory object are all set to default values, and the InfoReady flag is raised.  Otherwise, the display name is stored in the Tory object's CylonName field, the NonRoamableId value is copied to the Tory's field of the same name, and an attempt is made to retrieve a User^ object from that nonroamable value.  If the User^ attempt does not result in a null pointer, a task is created to get the user's picture using GetPictureAsync for the size 64x64 (though this can be changed to your needs using the desired size given in the UserPictureSize enum in the Windows API).  The result is stored in an IRandomAccessStreamReference^.  If the stream reference is not null, a task is called to OpenReadAsync() on the stream.  Otherwise, a nullptr is created as the result of the stream reference task in place of an IRandomAccessStreamWithContentType^.  If the stream w/ content type object is not null, the calling Tory's PictureStream field is set to the value of the stream, the PictureLocation field is set to the address of the stream, and the InfoReady flag is raised.  Otherwise, the Picture fields of the calling Tory are set to default values and the InfoReady flag is also raised.  If the attempt to retrieve the User^ object from the NonRoamableId value resulted in a nullptr, the Picture values are also set to default values, and the InfoReady flag is raised.  
