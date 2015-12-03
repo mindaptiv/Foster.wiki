@@ -236,10 +236,16 @@ deviceStruct acts as a container for holding specific information for a detected
  * _true if the device is the default option for its device type, false otherwise_
 
 ####Names
-* **std::string wName**
+* **std::string name**
  * _name of the device, a string of "0" denotes a device with no valid name found_
-* **std::string id**
- * _unique ID of the device, a string of "0" denotes a device with no valid ID found__
+* **std::string id_string**
+ * _unique ID of the device, a string of "0" denotes a device with no valid ID found_
+* **uint32_t id_int**
+ * _unique ID of the device in integer format_
+* **uint32_t usb_bus**
+ * _number of the USB bus the device is attached to_
+* **uint32_t udev_deviceNumber**
+ * _the udev number of the device_
 
 ###struct displayStruct
 displayStruct holds additional information for a display device not normally found in a deviceStruct, but contains a pointer to a deviceStruct so that its location may be used for the list of deviceStructs found in [cylonStruct.](https://github.com/mindaptiv/Foster/wiki/Structures#struct-cylonstruct)
