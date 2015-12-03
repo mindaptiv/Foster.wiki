@@ -31,7 +31,7 @@
 
 
 ###struct cylonStruct
-cylonStruct acts as a container for holding user profile information, system settings, and hardware specifications, and should be compatible with Foster, as well as any other libraries as part of [the Final Five project.](https://github.com/mindaptiv/Foster/wiki/About)
+cylonStruct acts as a container for holding user profile information, system settings, and hardware specifications, and should be compatible with Foster, as well as any other libraries as part of [the Centurion project.](https://github.com/mindaptiv/Foster/wiki/About)
 
 ####Variables
 ####Time
@@ -281,6 +281,22 @@ displayStruct holds additional information for a display device not normally fou
  * _the raw dots per inch across the width of the primary monitor_
 * **float rawDPIY**
  * _the raw dots per inch across the height of the primary monitor_
+* **uint32_t horizontalResolution**
+ * _the pixel count on the x-axis_
+* **uint32_t verticalResolution**
+ * _the pixel count on the y-axis_
+* **uint32_t upperLeftX**
+ * _the pixel value of the screen canvas created by combining all of the screens for the upper left x coordinate of the display_
+* **uint32_t upperLeftY**
+ * _the pixel value of the screen canvas created by combining all of the screens for the upper left y coordinate of the display_
+* **float refreshRate**
+ * _the refresh rate of the display measured in hertz_
+* **void* driverData**
+ * _driver data for the given display_
+* **unsigned char* colorData**
+ * _a buffer containing data on the color profile of the display_
+* **unsigned int colorLength**
+ * _the length of the buffer containing the colorData_
 
 ####3D
 * **uint32_t isStereoscopicEnabled**
