@@ -159,6 +159,9 @@ cylonStruct acts as a container for holding user profile information, system set
 ####Error
 * **int32 error**
  * _bit mask for holding error-state flags_
+ * _potential values incldue:_
+  * _1 = failed to correctly synchronize data between the controllers and detectedDevices lists_
+  * _2 = failed to correctly get the ID of a controllerStruct device_
 
 ###struct deviceStruct
 deviceStruct acts as a container for holding specific information for a detected device in a singular location.
