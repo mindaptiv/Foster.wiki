@@ -10,7 +10,7 @@
 * [Listeners](https://github.com/mindaptiv/Foster/wiki/Methods#listeners)
 
 ### Producers
-Producer functions make calls to WinRT and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
+Producer functions make calls to UWP and supported Win32 API's to get relevant system, user and hardware information.  After retrieving this information, these functions format and store the data in a given cylonStruct.
 * **void produceUsername(struct cylonStruct& tf)**
  * This function calls the Windows UserInformation GetDisplayNameAsync() method to retrieve the username of the current logged in user.  To allow rapid refreshes of a cylonStruct, a blocking loop prevents the function from proceeding until the asynchronous response has replied with a result.  Finally, the function converts the result into a wstring and stores it in the provided cylonStruct.
 
@@ -68,7 +68,7 @@ Builder functions are similar to constructors.  They call various producers to c
  * This function acts similar to a constructor for a cylonStruct.  The struct is initialized and then filled many of the above [producer methods](https://github.com/mindaptiv/Foster/wiki/Methods#producers), finally returning the new cylonStruct.
 
 * **struct deviceStruct buildDevice(Windows::Devices::Enumeration::DeviceInformation^ deviceInfo, unsigned int deviceType)**
- * This function acts similar to a constructor for a deviceStruct.  If the provided type is for a display, mouse, keyboard, or controller, a short if clause creates a "default" definition for these device types, and then returns immediately.  Otherwise, the provided deviceInfo object is probed and any metadata retrieved is stored before returning the new struct.  Fields that are not used in the Windows 8.1 context of the Final Five project (like vendorID) are set to a default.
+ * This function acts similar to a constructor for a deviceStruct.  If the provided type is for a display, mouse, keyboard, or controller, a short if clause creates a "default" definition for these device types, and then returns immediately.  Otherwise, the provided deviceInfo object is probed and any metadata retrieved is stored before returning the new struct.  Fields that are not used in the UWP context of the Centurion project (like vendorID) are set to a default.
 
 * **struct deviceStruct buildDevice(uint32_t userIndex)**
  * This function also builds a deviceStruct, but only to act as a parent superDevice for a controllerStruct.  The name is hardcoded as `"XINPUT CONTROLLER #" + userIndex`, the device id fields are set to the value of usderIndex, and a check is run to determine if the controller belongs to player 1 to set the userIndex field.  All other fields are set to default values.
@@ -94,7 +94,7 @@ Builder functions are similar to constructors.  They call various producers to c
 
 ### Kernel
 * **HMODULE GetKernelModule()**
- * This function allows produceMemoryInformation() to access Kernel32.lib from the WinRT context.  For more information, please see the [Ted's Blog](https://tedwvc.wordpress.com/2013/07/19/finding-the-kernel32-dll-module-handle-in-a-windows-store-app-using-approved-apis/) article on how this method works.  This method MAY not pass Windows Store submissions, so use at your own discretion.
+ * This function allows produceMemoryInformation() to access Kernel32.lib from the UWP context.  For more information, please see the [Ted's Blog](https://tedwvc.wordpress.com/2013/07/19/finding-the-kernel32-dll-module-handle-in-a-windows-store-app-using-approved-apis/) article on how this method works.  This method MAY not pass Windows Store submissions, so use at your own discretion.
 
 ### Debugging
 * **void debug(wstring str)**
