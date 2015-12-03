@@ -106,17 +106,17 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ####Memory
 * **uint64_t memoryBytes**
- * _the minimum supported RAM size (in bytes) for WinRT_
+ * _the total amount of space in memory (measured in bytes) that the current app has access to_
 * **uint32_t osArchitecture**
  * _operating system bit-level architecture, current supported values are:_
    * _32 = 32-bit OS_
     * _64 = 64-bit OS_
 * **uint32_t lowMemory**
- * _denotes if the machine is running low on memory, currently unused in the Windows 8.1 portion of the Final Five project_
+ * _denotes if the machine is running low on memory_
 * **uint32_t threshold**
- * _the threshold, measured in bytes that determines when the machine is running low on memory, currently unused in the Windows 8.1 portion of the Final Five project_
+ * _the threshold, measured in bytes, that determines when the machine is running low on memory_
 * **uint32_t bytesAvails**
- * _denotes the amount of memory that is currently available to use, currently unused in the Windows 8.1 portion of the Final Five project_
+ * _denotes the amount of memory that is currently available to use by the app_
 
 ####Account Picture
 * **uintptr_t pictureLocation**
@@ -158,7 +158,7 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ####Error
 * **int32 error**
- * _placeholder for returning errors_
+ * _bit mask for holding error-state flags_
 
 ###struct deviceStruct
 deviceStruct acts as a container for holding specific information for a detected device in a singular location.
@@ -179,6 +179,24 @@ deviceStruct acts as a container for holding specific information for a detected
     * _9 = mouse_
     * _10 = keyboard_
     * _11 = controller_
+    * _12 = touchscreen_
+    * _13 = touch pad_
+    * _14 = trackball_
+    * _15 = stylus_
+    * _16 = position_
+    * _17 = HID_
+    * _18 = rumble_
+    * _19 = sensor_
+    * _20 = bluetooth radio_
+    * _21 = physical_
+    * _22 = printer_
+    * _23 = hub_
+    * _24 = communications data_
+    * _25 = smart card_
+    * _26 = content security_
+    * _27 = personal healthcare_
+    * _28 = billboard_
+    * _29 = wireless phone_
 * **uint32_t displayIndex**
  * _denotes the index of this deviceStruct's corresponding displayStruct IFF its type is equal to 8, otherwise the value is defaulted to zero_
 * **uint32_t controllerIndex**
@@ -186,7 +204,7 @@ deviceStruct acts as a container for holding specific information for a detected
 * **uint32_t storageIndex**
  * _denotes the index of this deviceStruct's corresponding storageStruct IFF its type is equal to 4. otherwise the value is defaulted to zero_
 * **uint32_t sensorIndex**
- * _denotes the index of this deviceStruct's corresponding sensorStruct IFF its type is equal to 19, otherwise the value is defaulted to zereo_
+ * _denotes the index of this deviceStruct's corresponding sensorStruct IFF its type is equal to 19, otherwise the value is defaulted to zero_
 
 
 ####Location
