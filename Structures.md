@@ -415,5 +415,37 @@ storageStruct stores data specific to certain devices that are used for storage 
  * _Denotes if the given sensor is a wake up sensor, 1 for yes, 0 for no/unknown_
 
 ##Foster.h
+###Centurion::Tory
+Centurion::Tory is a helper reference class designed to make asynchronous calls to UWP API and pass the returned values back to a cylonStruct later on in run time when the async jobs have concluded.  This prevents busy waiting on a bunch of tasks when populating the rest of a cylonStruct's fields. 
+
+####Properties
+* **property Platform::String^ CylonName**
+ * _Forward facing, managed String object for holding the username of the current user_
+* **property Platform::String^ NonRoamableId**
+ * _Forward facing, managed String object for holding the non-roam-able id of the current user_
+* **property Platform::Boolean InfoReady**
+ * _Forward facing Boolean flag for denoting if the Tory object is ready to copy its info to a receiving cylonStruct_
+* **property Platform::Boolean InfoCopied**
+ * _Forward facing Boolean flag for denoting if the Tory object has already copied its info to a receiving cylonStruct_
+* **property IRandomAccessStreamWithContentType^ PictureStream**
+ * _Forward facing, managed stream object that contains the stream of the user's profile picture_
+* **property uintptr_t PictureLocation**
+ * _Forward facing address of the current user's profile picture in memory_
+
+####Private
+* **int nextUserNumber**
+ * _Used for traversing the users retrieved in an asynchronous call_
+* **Platform::String^ cylonName**
+ * _private version of the CylonName property_
+* **Platform::String^ nonRoamableId**
+ * _private version of the NonRoamableId property_
+* **Platform::Boolean infoReady**
+ * _private version of the InfoReady property_
+* **Platform::Boolean infoCopied**
+ * _private version of the InfoCopied property_
+* **IRandomAccessStreamWithContentType^ pictureStream_
+ * _private version of the pictureStream property_
+* **uintptr_t pictureLocation**
+ * _private version of the PictureLocation property_
 
 ##Foster.cpp
