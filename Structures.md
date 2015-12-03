@@ -413,3 +413,7 @@ storageStruct stores data specific to certain devices that are used for storage 
  * _The reporting mode for the given sensor, based on the Android mapping found [here](http://developer.android.com/reference/android/hardware/Sensor.html#getFifoMaxEventCount())_
 * **uint32_t isWakeUpSensor**
  * _Denotes if the given sensor is a wake up sensor, 1 for yes, 0 for no/unknown_
+
+##Foster.h
+
+##Foster.cpp
