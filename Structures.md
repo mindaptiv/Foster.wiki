@@ -319,6 +319,8 @@ controllerStruct acts as a container for holding specific information for a dete
 ####Player
 * **uint32_t userIndex**
  * _The player number of the controller, numbered 0-3_
+* **uint32_t id**
+ * _The id number of the controller, identical to userIndex in a UWP context_
 
 ####Buttons
 * **uint32_t packetNumber**
