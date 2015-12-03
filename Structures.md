@@ -449,3 +449,19 @@ Centurion::Tory is a helper reference class designed to make asynchronous calls 
  * _private version of the PictureLocation property_
 
 ##Foster.cpp
+###Gamepad State Tracking
+####enum gamepadUpdatingState
+* **STARTED**
+ * _the code is ready to start tracking updates for controllerStructs_
+* **REMOVED**
+ * _a controllerStruct has been removed, but at least one (possibly unresponsive) remains attached_
+* **ALL_REMOVED**
+ * _all controllerStructs have been removed_
+
+####Tracking Properties
+* **bool controllersPurged**
+ * _flag raised when the controllers list and all associated superDevice structs in the detectedDevices list have been erased_
+* **uint32_t presentGamepadsAdded**
+ * _the total amount of gamepads currently attached according to the Windows Gaming code, NOT The size of the controllers list_
+* **gamepadUpdatingState gamepadState**
+ * _an instance of the above enum used to track the current state of controller tracking_
