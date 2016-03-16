@@ -1,34 +1,35 @@
 # Structures
 ##Cylon.h
-* [struct cylonStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-cylonstruct)
- * [Time](https://github.com/mindaptiv/Foster/wiki/Structures#time)
- * [Date](https://github.com/mindaptiv/Foster/wiki/Structures#date)
- * [Time Zone](https://github.com/mindaptiv/Foster/wiki/Structures#time-zone)
- * [Processor](https://github.com/mindaptiv/Foster/wiki/Structures#processor)
- * [Memory](https://github.com/mindaptiv/Foster/wiki/Structures#memory)
- * [Account Picture](https://github.com/mindaptiv/Foster/wiki/Structures#account-picture)
- * [Device Information](https://github.com/mindaptiv/Foster/wiki/Structures#device-information)
- * [Error](https://github.com/mindaptiv/Foster/wiki/Structures#error)
-* [struct deviceStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-devicestruct)
- * [Type](https://github.com/mindaptiv/Foster/wiki/Structures#type)
- * [Location](https://github.com/mindaptiv/Foster/wiki/Structures#location)
- * [Names](https://github.com/mindaptiv/Foster/wiki/Structures#names)
- * [Usability](https://github.com/mindaptiv/Foster/wiki/Structures#usability)
-* [struct displayStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-displaystruct)
- * [Resolution](https://github.com/mindaptiv/Foster/wiki/Structures#resolution)
- * [Parent](https://github.com/mindaptiv/Foster/wiki/Structures#parent)
- * [Rotation](https://github.com/mindaptiv/Foster/wiki/Structures#rotation)
- * [3D](https://github.com/mindaptiv/Foster/wiki/Structures#3d)
-* [struct controllerStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-controllerstruct)
- * [Parent](https://github.com/mindaptiv/Foster/wiki/Structures#parent-1)
- * [Player](https://github.com/mindaptiv/Foster/wiki/Structures#player)
- * [Buttons](https://github.com/mindaptiv/Foster/wiki/Structures#buttons)
-* [struct mouseStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-mousestruct)
- * [Parent](https://github.com/mindaptiv/Foster/wiki/Structures#parent-2)
- * [Properties](https://github.com/mindaptiv/Foster/wiki/Structures#properties)
-* [struct sensorStruct](github.com/mindaptiv/Foster/wiki/Structures#struct-sensorstruct)
-* [struct storageStruct](github.com/mindaptiv/Foster/wiki/Structures#struct-storageStruct)
-
+* [struct cylonStruct](https://github.com/mindaptiv/Saul/wiki/Structures#struct-cylonstruct)
+ * [Time](https://github.com/mindaptiv/Saul/wiki/Structures#time)
+ * [Date](https://github.com/mindaptiv/Saul=/wiki/Structures#date)
+ * [Time Zone](https://github.com/mindaptiv/Saul/wiki/Structures#time-zone)
+ * [Processor](https://github.com/mindaptiv/Saul/wiki/Structures#processor)
+ * [Memory](https://github.com/mindaptiv/Saul/wiki/Structures#memory)
+ * [Account Picture](https://github.com/mindaptiv/Saul/wiki/Structures#account-picture)
+ * [Device Information](https://github.com/mindaptiv/Saul/wiki/Structures#device-information)
+ * [Error](https://github.com/mindaptiv/Saul/wiki/Structures#error)
+* [struct deviceStruct](https://github.com/mindaptiv/Saul/wiki/Structures#struct-devicestruct)
+ * [Type](https://github.com/mindaptiv/Saul/wiki/Structures#type)
+ * [Location](https://github.com/mindaptiv/Saul/wiki/Structures#location)
+ * [Names](https://github.com/mindaptiv/Saul/wiki/Structures#names)
+ * [Usability](https://github.com/mindaptiv/Saul/wiki/Structures#usability)
+* [struct displayStruct](https://github.com/mindaptiv/Saul/wiki/Structures#struct-displaystruct)
+ * [Resolution](https://github.com/mindaptiv/Saul/wiki/Structures#resolution)
+ * [Parent](https://github.com/mindaptiv/Saul/wiki/Structures#parent)
+ * [Rotation](https://github.com/mindaptiv/Saul/wiki/Structures#rotation)
+ * [3D](https://github.com/mindaptiv/Saul/wiki/Structures#3d)
+* [struct controllerStruct](https://github.com/mindaptiv/Saul/wiki/Structures#struct-controllerstruct)
+ * [Parent](https://github.com/mindaptiv/Saul/wiki/Structures#parent-1)
+ * [Player](https://github.com/mindaptiv/Saul/wiki/Structures#player)
+ * [Buttons](https://github.com/mindaptiv/Saul/wiki/Structures#buttons)
+* [struct mouseStruct](https://github.com/mindaptiv/Saul/wiki/Structures#struct-mousestruct)
+ * [Parent](https://github.com/mindaptiv/Saul/wiki/Structures#parent-2)
+ * [Properties](https://github.com/mindaptiv/Saul/wiki/Structures#properties)
+* [struct sensorStruct](github.com/mindaptiv/Saul/wiki/structures#struct-sensorstruct)
+* [struct storageStruct](github.com/mindaptiv/Saul/wiki/structures#struct-storageStruct)
+* [struct midiStruct](github.com/mindaptiv/Saul/wiki/structures#struct-midiStruct)
+* [struct midiPortStruct](github.com/mindaptiv/Saul/wiki/strucgtures#struct-midiPortStruct)
 
 ###struct cylonStruct
 cylonStruct acts as a container for holding user profile information, system settings, and hardware specifications, and should be compatible with Foster, as well as any other libraries as part of [the Centurion project.](https://github.com/mindaptiv/Foster/wiki/About)
@@ -47,19 +48,17 @@ cylonStruct acts as a container for holding user profile information, system set
 ####Date
 * **uint32_t day**
  * _day of the week, supported values are:_
-   * _1 = Sunday_
-    * _2 = Monday_
-    * _3 = Tuesday_
-    * _4 = Wednesday_
-    * _5 = Thursday_
-    * _6 = Friday_
-    * _7 = Saturday_
-    * _0 = error/invalid/missing_
+   * _0 = Sunday_
+    * _1 = Monday_
+    * _2 = Tuesday_
+    * _3 = Wednesday_
+    * _4 = Thursday_
+    * _5 = Friday_
+    * _6 = Saturday_
 * **uint32_t date**
  * _today's date, 1-31_
 * **uint32_t month**
  * _the current month, supported values are:
-   * _0 = error/invalid/missing_
    * _1 = January_
     * _2 = February_
     * _3 = March_
@@ -87,10 +86,10 @@ cylonStruct acts as a container for holding user profile information, system set
  * _standard abbreviation for time zone (EST, MST, etc.)_
 
 ####Processor
-* **std::string architecture**
- * _architecture of the processor_
+* **std:;string architecture**
+ * _architecture of the processor (i.e. Itanium, etc.)_
 * **uint16_t processorLevel**
- * _placeholder for architecture-dependent processor level information provided by Windows_
+ * _placeholder for architecture-dependent processor level information provided by Windows, currently unused_
 * **uint32_t pageSize**
  * _page size utilized by processor, measured in bytes_
 * **uint32_t processorCount**
@@ -106,17 +105,17 @@ cylonStruct acts as a container for holding user profile information, system set
 
 ####Memory
 * **uint64_t memoryBytes**
- * _the total amount of space in memory (measured in bytes) that the current app has access to_
+ * _the total installed RAM in bytes_
+* **uint64_t threshold**
+ * _the amount of RAM in bytes that signifies the device is running low on memory_
+* **uint64_t bytesAvails**
+ * _the amount of RAM free in bytes_
+* **int lowMemory**
+ * _a value of 1 denotes that the device is running low on memory, otherwise the value is set to 0_
 * **uint32_t osArchitecture**
  * _operating system bit-level architecture, current supported values are:_
    * _32 = 32-bit OS_
     * _64 = 64-bit OS_
-* **uint32_t lowMemory**
- * _denotes if the machine is running low on memory_
-* **uint32_t threshold**
- * _the threshold, measured in bytes, that determines when the machine is running low on memory_
-* **uint32_t bytesAvails**
- * _denotes the amount of memory that is currently available to use by the app_
 
 ####Account Picture
 * **uintptr_t pictureLocation**
@@ -124,7 +123,7 @@ cylonStruct acts as a container for holding user profile information, system set
 * **std::string pictureType**
  * _gives the file extension of the picture variable, used for debugging purposes_
 * **std::string picturePath**
- * _denotes the file path to user profile picture_
+ * _the file system path where the picture is stored_
 
 ####Device Information
 * **uint32_t installedDeviceCount**
@@ -149,19 +148,18 @@ cylonStruct acts as a container for holding user profile information, system set
  * _doubly linked list filled with nodes of type [displayStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-displaystruct), for holding all detected displays' metadata_
 * **std::list<struct controllerStruct> controllers**
  * _doubly linked list filled with nodes of type [controllerStruct](https://github.com/mindaptiv/Foster/wiki/Structures#struct-controllerstruct), for holding all detected controller's metadata_
-* **std::list<struct sensorStruct> sensors**
- * _doubly linked list filled with nodes of type [sensorStruct](github.com/mindaptiv/foster/wiki/structures#struct-sensorstruct), for holding all detected sensor's metadata_
 * **std::list<struct storageStruct> storages**
- * _doubly linked list filled with nodes of type [storageStruct](github.com/mindaptiv/foster/wiki/structures#struct-storagestruct), for holding all detected storage device metadata_
+ * _doubly linked list filled with nodes of type storageStruct_
+* **std::list<struct sensorStruct> sensors**
+ * _doubly linked list filled with nodes of type sensorsStruct_
+* **std::list<struct midiStruct> midiDevices**
+ * _doubly linked list filled with nodes of type midiStruct_
 * **struct mouseStruct mice**
  * _holds pooled metadata for all detected mice in a singular container_
 
 ####Error
 * **int32 error**
- * _bit mask for holding error-state flags_
- * _potential values incldue:_
-  * _1 = failed to correctly synchronize data between the controllers and detectedDevices lists_
-  * _2 = failed to correctly get the ID of a controllerStruct device_
+ * _placeholder for returning errors_
 
 ###struct deviceStruct
 deviceStruct acts as a container for holding specific information for a detected device in a singular location.
@@ -174,7 +172,7 @@ deviceStruct acts as a container for holding specific information for a detected
     * _1 = generic type_
     * _2 = audio capture_
     * _3 = audio render_
-    * _4 = portable storage_
+    * _4 = storage_
     * _5 = video capture_
     * _6 = image scanner_
     * _7 = location aware_
@@ -187,30 +185,27 @@ deviceStruct acts as a container for holding specific information for a detected
     * _14 = trackball_
     * _15 = stylus_
     * _16 = position_
-    * _17 = HID_
+    * _17 = **currently unused**_
     * _18 = rumble_
     * _19 = sensor_
     * _20 = bluetooth radio_
-    * _21 = physical_
-    * _22 = printer_
-    * _23 = hub_
-    * _24 = communications data_
-    * _25 = smart card_
-    * _26 = content security_
-    * _27 = personal healthcare_
-    * _28 = billboard_
-    * _29 = wireless phone_
+
 * **uint32_t displayIndex**
  * _denotes the index of this deviceStruct's corresponding displayStruct IFF its type is equal to 8, otherwise the value is defaulted to zero_
 * **uint32_t controllerIndex**
  * _denotes the index of this deviceStruct's corresponding controllerStruct IFF its type is equal to 11, otherwise the value is defaulted to zero_
+* **uint32_t sensorsIndex**
+ * _denotes the index of this struct's corresponding sensorStruct IFF its type is equal to 19, otherwise the value is defaulted to zero_
 * **uint32_t storageIndex**
- * _denotes the index of this deviceStruct's corresponding storageStruct IFF its type is equal to 4. otherwise the value is defaulted to zero_
-* **uint32_t sensorIndex**
- * _denotes the index of this deviceStruct's corresponding sensorStruct IFF its type is equal to 19, otherwise the value is defaulted to zero_
-
+ * _denotes the index of this struct's corresponding storageStruct IFF its type is equal to 17, otherwise the value is defaulted to zero_ 
+* **uint32_t midiIndex**
+ * _denotes the index of this struct's corresponding midiStruct IFF its type is equal to 30, otherwise the value is defaulted to zero_
+* **uint32_t vendorID**
+ * _denotes the vendor ID of the device, when available_
 
 ####Location
+* **uint32_t orientation**
+ * _for cameras, denotes the orientation of the device IFF its type is equal to 5 (camera), otherwise defaults to 0.  While not yet implemented, this will also extend to devices of type 8 (display)_
 * **uint32_t panelLocation**
  * _for built in devices, such as laptop webcams, this value denotes the location of the device on the computer, supported values are:_
    * _0 = error/invalid/unknown_
@@ -224,13 +219,6 @@ deviceStruct acts as a container for holding specific information for a detected
  * _true if device is located in the lid of the computer, false otherwise_
 * **uint32_t inDock**
  * _true if device is located in the dock of the computer, false otherwise_
-* **uint32_t orientation**
- * _the current rotation of the device, supported values are:_
-  * _0 = no rotation_
-  * _1 = landscape_
-  * _2 = portrait_
-  * _4 = flipped landscape_
-  * _8 = flipped portrait_
 
 ####Usability
 * **uint32_t isEnabled**
@@ -239,16 +227,16 @@ deviceStruct acts as a container for holding specific information for a detected
  * _true if the device is the default option for its device type, false otherwise_
 
 ####Names
-* **std::string name**
+* **std::string wName**
  * _name of the device, a string of "0" denotes a device with no valid name found_
 * **std::string id_string**
- * _unique ID of the device, a string of "0" denotes a device with no valid ID found_
+ * _unique ID of the device, a string of "0" denotes a device with no valid ID found__
 * **uint32_t id_int**
- * _unique ID of the device in integer format_
+ * _unique ID of the device in integer format, when supported_
 * **uint32_t usb_bus**
- * _number of the USB bus the device is attached to_
+ * _the usb bus number of the device, where applicable_
 * **uint32_t udev_deviceNumber**
- * _the udev number of the device_
+ * _the udev device number for the device_
 
 ###struct displayStruct
 displayStruct holds additional information for a display device not normally found in a deviceStruct, but contains a pointer to a deviceStruct so that its location may be used for the list of deviceStructs found in [cylonStruct.](https://github.com/mindaptiv/Foster/wiki/Structures#struct-cylonstruct)
@@ -257,6 +245,8 @@ displayStruct holds additional information for a display device not normally fou
 ####Parent
 * **struct deviceStruct superDevice**
  * _The displayStruct's parent deviceStruct container_
+* **uint32_t deviceIndex**
+ * _The superDevice's index in detectedDevices_
 
 ####Rotation
 * **uint32_t rotationPreference**
@@ -283,7 +273,7 @@ displayStruct holds additional information for a display device not normally fou
 
 ####Resolution
 * **float resolutionScale**
- * _the current scale of the resolution in reference to the size of the primary monitor as a decimal multiplier_
+ * _the current scale of the resolution in reference to the size of the primary monitor, as decimal multiplier (100% = 1.0, etc.)_
 * **float logicalDPI**
  * _the logical dots per inch of the primary monitor_
 * **float rawDPIX**
@@ -291,21 +281,23 @@ displayStruct holds additional information for a display device not normally fou
 * **float rawDPIY**
  * _the raw dots per inch across the height of the primary monitor_
 * **uint32_t horizontalResolution**
- * _the pixel count on the x-axis_
+ * _the horizontal resolution of the display_
 * **uint32_t verticalResolution**
- * _the pixel count on the y-axis_
-* **uint32_t upperLeftX**
- * _the pixel value of the screen canvas created by combining all of the screens for the upper left x coordinate of the display_
+ * _the vertical resolution of the display_
 * **uint32_t upperLeftY**
- * _the pixel value of the screen canvas created by combining all of the screens for the upper left y coordinate of the display_
+ * _the upper left Y pixel value for the combined screen canvas of all displays_
+* **uint32_t upperLeftX**
+ * _the upper left X pixel value for the combined screen canvas of all displays_
+
+####Other
 * **float refreshRate**
- * _the refresh rate of the display measured in hertz_
+ * _the rate at which the screen refreshes_
 * **void* driverData**
- * _driver data for the given display_
+ * _a pointer to driver specific data on the display_
 * **unsigned char* colorData**
- * _a buffer containing data on the color profile of the display_
+ * _a data stream for the color profile of the screen_
 * **unsigned int colorLength**
- * _the length of the buffer containing the colorData_
+ * _the size of the colorData buffer_
 
 ####3D
 * **uint32_t isStereoscopicEnabled**
@@ -318,12 +310,12 @@ controllerStruct acts as a container for holding specific information for a dete
 ####Parent
 * **struct deviceStruct superDevice**
  * _The corresponding deviceStruct for this controllerStruct_
+* **uint32_t deviceIndex**
+ * _The superDevice's index in detectedDevices_
 
 ####Player
 * **uint32_t userIndex**
- * _The player number of the controller, numbered 0-3_
-* **uint32_t id**
- * _The id number of the controller, identical to userIndex in a UWP context_
+ * _The player number of the controller, starting from 0 (typically 0-3 for a 4 player game, so player 1 in a given game would be userIndex 0)_
 
 ####Buttons
 * **uint32_t packetNumber**
@@ -331,35 +323,17 @@ controllerStruct acts as a container for holding specific information for a dete
 * **uint16_t buttons**
  * _Bit mask based on [Windows documentation](https://msdn.microsoft.com/en-us/library/windows/desktop/microsoft.directx_sdk.reference.xinput_gamepad(v=vs.85).aspx) that defines which buttons are currently being pressed_
 * **float leftTrigger**
- * _Value between 0 & 1.0 representing how far the left trigger is depressed_
+ * _Value between 0 & 255 representing how far the left trigger is depressed_
 * **float rightTrigger**
- * _Value between 0 & 1.0 representing how far the right trigger is depressed_
+ * _Value between 0 & 255 representing how far the right trigger is depressed_
 * **float thumbLeftX**
- * _Left thumbstick x-axis value between -1.0 and 1.0, a value of 0 is centered, negative values signify left, positive values signify right_
+ * _Left thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
 * **float thumbRightX**
- * _Right thumbstick x-axis value between -1.0 and 1.0, a value of 0 is centered, negative values signify left, positive values signify right_
+ * _Right thumbstick x-axis value between -32768 and 32767, a value of 0 is centered, negative values signify left, positive values signify right_
 * **float thumbLeftY**
- * _Left thumbstick y-axis value between -1.0 and 1.0, a value of 0 is centered, negative values signify down, positive values signify up_
+ * _Left thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
 * **float thumbRightY**
- * _Right thumbstick y-axis value between -1.0 and 1.0, a value of 0 is centered, negative values signify down, positive values signify up_
-
-###struct mouseStruct
-mouseStruct stores a pooled set of data on the capabilities of all attached/detected mice.
-
-####Variables
-####Parent
-* **struct deviceStruct superDevice**
- * _The corresponding "parent" deviceStruct for the mouseStruct_
-
-####Properties
-* **uint32_t anyRightLeftSwapped**
- * _True if any of the attached mice have their left/right click buttons swapped, false otherwise_
-* **uint32_t anyVerticalWheelPresent**
- * _True if any of the attached mice have a vertical wheel, false otherwise_
-* **uint32_t anyHorizontalWheelPresent**
- * _True if any of the attached mice have a horizontal wheel, false otherwise_
-* **uint32_t maxNumberOfButtons**
- * _The number of buttons found on the detected/attached mouse with the most buttons_
+ * _Right thumbstick y-axis value between 32768 and 32767, a value of 0 is centered, negative values signify down, positive values signify up_
 
 ###struct storageStruct
 storageStruct stores data specific to certain devices that are used for storage capabilities.
@@ -368,6 +342,8 @@ storageStruct stores data specific to certain devices that are used for storage 
 ####Parent
 * **struct deviceStruct superDevice**
  * _The corresponding "parent" device for the storageStruct_
+* **uint32_t deviceIndex**
+ * _The superDevice's index in detectedDevices_
 
 ####Properties
 * **std::string path**
@@ -380,11 +356,14 @@ storageStruct stores data specific to certain devices that are used for storage 
  * _If the storage drive is emulated, 0 for no/unknown, 1 for yes_
 
 ###struct sensorStruct
+sensorStruct stores data specific to certain devices that are used as on-board or peripheral sensors for the given operating environment.  
 
 ####Variables
 ####Parent
 * **struct deviceStruct superDevice**
  * _The corresponding "parent" device for the sensorStruct_
+* **uint32_t deviceIndex**
+ * _The superDevice's index in detectedDevices_
 
 ####Properties
 * **uint32_t minDelay**
@@ -413,6 +392,73 @@ storageStruct stores data specific to certain devices that are used for storage 
  * _The reporting mode for the given sensor, based on the Android mapping found [here](http://developer.android.com/reference/android/hardware/Sensor.html#getFifoMaxEventCount())_
 * **uint32_t isWakeUpSensor**
  * _Denotes if the given sensor is a wake up sensor, 1 for yes, 0 for no/unknown_
+
+###struct mididStruct
+midiStructs are native representations of data retrieved from the Android Midi class.
+
+####Variables
+####Parent
+* **struct deviceStruct superDevice**
+ * _The corresponding "parent" device of this MIDI device_
+* **uint32_t deviceIndex**
+ * _The superDevice's index in detectedDevices_
+
+####ID
+* **uint32_t id**
+ * _The id of the MIDI device_
+* **uint32_t type**
+ * _The type of MIDI device (bluetooth, usb, or virtual)_
+
+####Ports
+* **uint32_t inCount**
+ * _the number of input ports for the device_
+* **uint32_t outCount**
+ * _the number of output ports for the device_
+* **std:list<struct midiPortStruct> ports**
+ * _a list of port structures for the device_
+
+####Strings
+* **std::string vendorName**
+ * _the vendor name for the device_
+* **std::string productName**
+ * _the product name for the device_
+* **std::string deviceName**
+ * _the device name_
+* **std::string versionNumber**
+ * _the device version number_
+* **std::string serialNumber**
+ * _the serial number of the device_
+
+###midiPortStruct
+Represents a port for a MIDI device.
+
+####Variables
+* **std::string name**
+ * _the name of the device_
+* **uint32_t number**
+ * _the port number_
+* **uint32_t type**
+ * _the type (in or out) of port_
+
+###struct mouseStruct
+mouseStruct stores a pooled set of data on the capabilities of all attached/detected mice, it is unused for the Saul portion of the Centurion project.
+
+####Variables
+####Parent
+* **struct deviceStruct superDevice**
+ * _The corresponding "parent" deviceStruct for the mouseStruct_
+* **uint32_t deviceIndex**
+ * _The superDevice's index in detectedDevices_
+
+####Properties
+* **uint32_t anyRightLeftSwapped**
+ * _True if any of the attached mice have their left/right click buttons swapped, false otherwise_
+* **uint32_t anyVerticalWheelPresent**
+ * _True if any of the attached mice have a vertical wheel, false otherwise_
+* **uint32_t anyHorizontalWheelPresent**
+ * _True if any of the attached mice have a horizontal wheel, false otherwise_
+* **uint32_t maxNumberOfButtons**
+ * _The number of buttons found on the detected/attached mouse with the most buttons_
 
 ##Foster.h
 ###Centurion::Tory
